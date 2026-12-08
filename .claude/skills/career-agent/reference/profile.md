@@ -9,6 +9,7 @@
 - **Work authorization:** F-1 student. Can intern via **CPT**; eligible for **OPT** after graduation. Needs sponsorship long-term.
 - **Athletics:** Former professional soccer player, Clube Atlético Mineiro (Mar 2022 – Feb 2024). Current Team Captain, Men's Soccer, STU. 13+ years in soccer.
 - **Campus involvement:** SMITH Investment Club (STU) · Honors College
+- **GPA:** 3.8 (cumulative, given by Luan 12/08/2026)
 - **Licensing:** preparing for the SIE exam
 - **Travel:** U.S., Brazil, Portugal, Italy
 
@@ -31,7 +32,7 @@
 ## Open items to ask him about
 1. **Degree title:** exact wording on transcript (BBA vs. "B.S. in Business Management").
 2. **Graduation date:** confirm the December 2027 extension is approved and I-20 extended; then update every resume to "Expected December 2027."
-3. **GPA:** needed for JPMorgan (3.2 minimum) and Inter&Co (3.2+ is a plus).
+3. ~~GPA~~ → answered: 3.8 (12/08/2026).
 4. **R.V. Owens Strategic Group finance internship:** dates, title, responsibilities → add to master.
 5. **IT automation metric:** old resume said automations "cut average ticket resolution time by…" — number was cut off.
 6. **Ticketing system name** used in STU IT.

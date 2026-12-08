@@ -3,13 +3,13 @@
 | Company / Role | Status | Notes |
 |---|---|---|
 | Dolce & Gabbana Beauty, LatAm Influencer Marketing Intern | Resume built | Deadline was Nov 16, 2026; email HR.DGBeauty@dolcegabbana.it, subject "LATAM INFLUENCER MKT INTERN - LUAN RIBEIRO" |
-| Inter Miami, Partnership Development Intern (Spring 2027) | Resume + CL built | **Top pick #1**; Paylocity 4592285; ✅ verified open 12/08 (Jan 11–Jun 4, <20 hrs/wk) |
+| Inter Miami, Partnership Development Intern (Spring 2027) | **Applied** (confirmed 12/08) | **Top pick #1**; Paylocity 4592285; ✅ verified open 12/08 (Jan 11–Jun 4, <20 hrs/wk) |
 | Inter Miami, Partnership Activation Intern | Resume + CL built | **Top pick #2** |
 | Inter Miami, Operations Intern | Resume + CL built | **Top pick #3** |
 | Inter Miami, Community Intern | Closed (verified 12/08) | Paylocity 4592383 returns JobNotFound |
 | Inter Miami, Guest Services Intern | Resume + CL built | Strong fit |
 | Inter Miami, Business Intelligence Intern | Resume + CL built | Gap: ML algorithms |
-| Inter Miami, BI Software Development Intern | Resume + CL built | Expect a technical interview; Paylocity 4592733; ✅ verified open 12/08 |
+| Inter Miami, BI Software Development Intern | **Applied** (confirmed 12/08) | Expect a technical interview; Paylocity 4592733; ✅ verified open 12/08 |
 | Inter Miami, IT Intern | Resume + CL built | Direct experience match |
 | Inter Miami, Communications / HR / Foundation Interns | Resume + CL built | Lower priority; overlap with others |
 | Inter Miami, Activations Ambassador | Skipped | Requires permanent work authorization |

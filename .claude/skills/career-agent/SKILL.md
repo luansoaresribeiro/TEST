@@ -25,6 +25,7 @@ Goal: maximize relevance, credibility and competitiveness — not just make thin
 | `reference/master-resume.md` | The untailored master resume |
 | `reference/cover-letter-template.md` | Cover letter structure, tone reference, honesty rules |
 | `reference/tracker.md` | Application tracker |
+| `reference/application-process.md` | How applications are prepared, approved and submitted + standard form answers |
 | `reference/job-search.md` | Job/internship search playbook (scope, sources, screening, ranking, digest) |
 | `digests/` | Weekly job digests |
 | `templates/` | Luan's design .docx files (master, tailored versions, Hard Rock/F1 cover letter) |
