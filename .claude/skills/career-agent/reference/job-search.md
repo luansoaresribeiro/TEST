@@ -35,6 +35,16 @@ Not now: Fall 2027, full-time post-graduation (revisit mid-2027).
 - **BD/Intl, Miami LatAm hubs:** TikTok GBS-LATAM · Meta / Google / Amazon LatAm teams · Mercado Libre · Rappi · dLocal · EBANX · Blue Water Shipping · Kuehne+Nagel / DHL / logistics in Doral · Latam Airlines · Embraer · Visa / Mastercard LAC (Miami HQs) · Royal Caribbean · Carnival · Lennar · Burger King / RBI
 - **Sports:** Inter Miami · Miami Heat · Miami Dolphins / Hard Rock Stadium (F1 Miami GP, Miami Open) · Florida Panthers · Miami Marlins · Wasserman · CAA Sports · Octagon · Endeavor/IMG · MLS / NWSL / CONCACAF (Miami HQ) · Learfield · Legends · Fanatics · U.S. Soccer · FIFA World Cup 2026 legacy orgs
 
+## Link verification (MANDATORY, Luan's rule 12/08/2026)
+Never give Luan a posting unless its link was opened **in this run** and the position is confirmed **open**:
+1. Open the employer/ATS page itself (not an aggregator snippet). Follow redirects to the final URL.
+2. Treat as **closed/expired** if: HTTP 404/410, a redirect to a generic careers/search page, text like "no longer accepting applications", "position has been filled", "job not found", "expired", or a deadline in the past.
+3. Confirm **open** only if the page shows the posting itself with an active Apply button/link, or says it is accepting applications.
+4. Give Luan the **final working URL** (employer/ATS link, not aggregator or redirect-tracking links), plus "Verified open on MM/DD/YYYY".
+5. If a page can't be loaded (network block, login wall), it is **not** a pick: list it under "Couldn't verify" with the reason, no link presented as working.
+6. Read the eligibility details (sponsorship, grad window, GPA, hours, deadline) **from that verified page**, not from search snippets.
+7. Recheck any tracker row with status "Found – not applied" each run; mark closed ones "Closed (verified MM/DD)".
+
 ## Screening (every result, before it reaches Luan)
 Apply the eligibility deal-breakers in `SKILL.md`. Mark each result:
 - ✅ **Eligible:** no conflicts found

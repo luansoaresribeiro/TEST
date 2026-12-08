@@ -20,13 +20,13 @@
 | Dietz Sports & Entertainment | Skipped | Michigan, likely unpaid/for credit |
 | Wärtsilä, Summer 2027 Corporate Internship | Skipped | Excludes F-1 |
 | Miami Open, operations role | Pending | Wanted light tailoring; posting not yet shared |
-| F1 Miami GP, 2027 MIA Academy Internship (Spring, Jan 18–May 7) | Found – not applied | Built for STU students; paid; 25–30 hrs/wk to verify; deadline unknown |
-| Citi, Wealth – LATAM Summer Analyst 2027 (Miami) | Found – not applied | Grad window fits; GPA 3.4 preferred; possible no-sponsorship clause; maybe closes Dec 17 |
-| TikTok, Client Solutions Manager Intern GBS-LATAM, Summer 2027 (Miami) | Found – not applied | Sponsorship not stated |
-| NBCUniversal, International Strategy / LATAM Ad Sales Intern, Summer 2027 (Miami) | Found – not applied | Jun 7–Aug 13, 2027 |
-| Kaufman Rossin, Marketing & BD Intern, Spring/Summer 2027 (Miami, hybrid) | Found – not applied | 20–40 hrs; posting may be older, verify |
-| JPMorgan, AWM Private Bank Advisor Summer Analyst – LATAM 2027 | Found – not applied | Verify location and sponsorship |
-| Simon-Kucher, Summer 2027 Intern, Americas | Found – not applied | Location TBD |
-| Sony Music, Summer 2027 Internship (Miami) | Found – not applied | Paid |
+| F1 Miami GP, 2027 MIA Academy Internship (Spring, Jan 18–May 7) | Unverified lead | Built for STU students; paid; 25–30 hrs/wk to verify; deadline unknown |
+| Citi, Wealth – LATAM Summer Analyst 2027 (Miami) | Unverified lead | Grad window fits; GPA 3.4 preferred; possible no-sponsorship clause; maybe closes Dec 17 |
+| TikTok, Client Solutions Manager Intern GBS-LATAM, Summer 2027 (Miami) | Unverified lead | Sponsorship not stated |
+| NBCUniversal, International Strategy / LATAM Ad Sales Intern, Summer 2027 (Miami) | Unverified lead | Jun 7–Aug 13, 2027 |
+| Kaufman Rossin, Marketing & BD Intern, Spring/Summer 2027 (Miami, hybrid) | Unverified lead | 20–40 hrs; posting may be older, verify |
+| JPMorgan, AWM Private Bank Advisor Summer Analyst – LATAM 2027 | Unverified lead | Verify location and sponsorship |
+| Simon-Kucher, Summer 2027 Intern, Americas | Unverified lead | Location TBD |
+| Sony Music, Summer 2027 Internship (Miami) | Unverified lead | Paid |
 
 **Note:** too many applications to one employer (Inter Miami) can look unfocused. Recommend sending 2–4 at most.
