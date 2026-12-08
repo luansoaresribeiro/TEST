@@ -11,7 +11,15 @@
 6. **Submit** after "approve":
    - Public forms (Paylocity, Greenhouse, Lever, Workable without login): Claude fills and submits via headless browser, then saves a screenshot of the confirmation page in `output/confirmations/`.
    - Login-required portals (TikTok, Workday, Oracle/JPM, Handshake, LinkedIn Easy Apply): Claude can't log in as Luan → hand him a submission kit (files + copy-paste answers + link). He submits.
-7. **Track**: tracker status "Applied MM/DD/YYYY" (+ how: Claude-submitted / Luan-submitted), and add a follow-up reminder ~10 business days later.
+7. **Track**: after submitting, status = **"Submitted MM/DD – awaiting confirmation email"**. It becomes **"Applied MM/DD (confirmed by email)"** ONLY when the employer's confirmation email arrives in Gmail (Luan's rule 12/08/2026). No confirmation within 48h → tell Luan; the submission may have failed.
+8. Follow-up reminder ~10 business days after the confirmation.
+
+## Email watch (Luan's rule 12/08/2026)
+- Check Gmail regularly for employer/ATS emails about his applications: confirmations, interview invites, assessments, rejections, offers, recruiter replies.
+- **Notify Luan every time a new one arrives** (push notification + short summary: company, role, what they want, deadline/action).
+- Update the application status.
+- Keep email-derived details (senders, thread IDs, email content) ONLY in `private/` (gitignored, never pushed). Log handled thread IDs in `private/email-log.md` so nothing is announced twice.
+- Ignore newsletters, job alerts and marketing.
 
 ## Standard answers
 | Question | Answer |
