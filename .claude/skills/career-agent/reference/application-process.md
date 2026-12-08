@@ -26,7 +26,7 @@
 |---|---|
 | Legal name | Luan Soares Ribeiro |
 | Email / phone | luan26ribeiro@gmail.com · (786) 656-6926 |
-| Location | Miami, FL (full street address: ask Luan the first time it's required) |
+| Address (all applications) | 16401 NW 37th Avenue, Miami Gardens, FL 33054, Miami-Dade County, USA (St. Thomas University; Luan's choice 12/08/2026) |
 | LinkedIn | linkedin.com/in/luansoaresribeiro |
 | School / degree | St. Thomas University, BBA, Finance Minor, International Business focus; expected December 2027 |
 | GPA | 3.8 |
@@ -36,5 +36,6 @@
 | Availability | State exact start/end dates from the posting; flag clashes |
 | EEO / gender / race / veteran / disability | "Decline to self-identify" unless Luan says otherwise |
 | How did you hear about us? | Company careers site (or the actual source) |
+| SMS / text consent | Always Yes (Luan 12/08/2026) |
 | Salary expectations | Ask Luan |
 | Certification / signature ("I certify the info is true") | Only on an approved package |
