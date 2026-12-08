@@ -16,7 +16,7 @@ Not now: Fall 2027, full-time post-graduation (revisit mid-2027).
 3. **Sports business**: partnerships, activation, operations, ticketing/revenue, business strategy.
 
 ## Sources (use all that work, in this order)
-1. **ZipRecruiter** tool `search_jobs` (works in interactive sessions; the weekly scheduled run has no connectors, so it relies on sources 2–3). Use `employment_types: ["INTERNSHIP"]`, `country_admin_code: "US"`.
+1. **ZipRecruiter** tool `search_jobs` (interactive sessions only; scheduled runs have no connectors). Its results are leads only: every one must pass Link verification below.
    - Spring: `location: "Miami, FL"`, `radius_miles: 30`.
    - Summer: one run with `location: "Miami, FL"`, then nationwide runs (omit location) per keyword.
    - Weekly digest: `max_posted_minutes_ago: 10080` (last 7 days).
@@ -67,3 +67,8 @@ Also drop: retail store-management, pure engineering/data science (ML gap), unpa
 4. **Suggested next action:** e.g., "Build resume + CL for #1 and #2"
 
 Then add new top picks to `tracker.md` with status "Found – not applied". Commit and push.
+
+## How to verify (this environment)
+- Session must run in the **"test (career agent)"** cloud environment (allows the main ATS hosts). Other employer hosts are blocked → "Couldn't verify" (or ask Luan to add the host).
+- Headless Chromium via Playwright, through the HTTPS proxy: `chromium.launch({ proxy: { server: process.env.HTTPS_PROXY } })`, `waitUntil: 'networkidle'`, then read `body` text for open/closed signals. Many ATS pages (TikTok, TeamWork, Paylocity) need JS; plain curl isn't enough.
+- Paylocity: `Details/<id>` redirecting to `JobNotFound` = closed. TeamWork: "This job is closed to new applications" = closed.
