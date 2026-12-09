@@ -21,7 +21,7 @@
 | Wärtsilä, Summer 2027 Corporate Internship | Skipped | Excludes F-1 |
 | Miami Open, operations role | Pending | Wanted light tailoring; posting not yet shared |
 | TikTok, Client Solutions Manager Intern GBS-LATAM, Summer 2027 (Miami) | Resume + CL built 12/08, awaiting Luan's submit (login portal) | ✅ verified open 12/08; rolling; max 2 TikTok apps; lifeattiktok.com/search/7684612598114240821 |
-| Groot Hospitality, Marketing Intern, Spring 2027 (Miami Beach) | Found – not applied | ✅ verified open 12/08; $15/hr; 20–29 hrs/wk (clash) |
+| Groot Hospitality, Marketing Intern, Spring 2027 (Miami Beach) | **Applied 12/09/2026** (confirmation email; submitted by Claude with Luan's approval) | ✅ verified open 12/08; $15/hr; 20–29 hrs/wk (clash) |
 | F1 Miami GP, 2027 MIA Academy Internship | Closed (verified 12/08) | TeamWork: closed to new applications |
 | Citi, Wealth – LATAM Summer Analyst 2027 | Closed (verified 12/08) | 404 |
 | Sony Music, Summer 2027 Internship (Miami) | Skipped | Open until Jan 15, 2027 but requires fluent Spanish |
