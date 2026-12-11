@@ -2,6 +2,7 @@
 
 - **Name:** Luan Soares Ribeiro
 - **Location:** Miami, FL. From Rio de Janeiro, Brazil; strong ties to Brazil and the LatAm market.
+- **Citizenship / Brazil:** Brazilian national (right to work in Brazil); holds a valid Brazilian driver's license (CNH, category B). Will be in Brazil for Summer 2027 (available mid-May to mid-August 2027). Said he does not need employer housing (Protective application, 12/11/2026).
 - **Contact:** luan26ribeiro@gmail.com · (786) 656-6926 · linkedin.com/in/luansoaresribeiro
 - **Education:** BBA, St. Thomas University (STU), Miami Gardens, FL. Finance Minor, International Business focus, Honors College. **Expected graduation: December 2027** (moved from May 2027).
 - **High school:** Colégio Anglo-Americano, Rio de Janeiro
