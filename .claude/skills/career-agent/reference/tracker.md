@@ -1,9 +1,9 @@
-# Application tracker (last updated 12/08/2026, first digest added)
+# Application tracker (last updated 12/11/2026)
 
 | Company / Role | Status | Notes |
 |---|---|---|
 | Dolce & Gabbana Beauty, LatAm Influencer Marketing Intern | Resume built | Deadline was Nov 16, 2026; email HR.DGBeauty@dolcegabbana.it, subject "LATAM INFLUENCER MKT INTERN - LUAN RIBEIRO" |
-| Inter Miami, Partnership Development Intern (Spring 2027) | **Applied 11/04/2026** (confirmation email, sent by Luan) | **Top pick #1**; Paylocity 4592285; ✅ verified open 12/08 (Jan 11–Jun 4, <20 hrs/wk) |
+| Inter Miami, Partnership Development Intern (Spring 2027) | **Applied 11/04/2026** (confirmation email, sent by Luan) | **Top pick #1**; Paylocity 4592285 now JobNotFound (verified 12/11) |
 | Inter Miami, Partnership Activation Intern | **Applied 11/04/2026** (confirmation email, sent by Luan) | **Top pick #2** |
 | Inter Miami, Operations Intern | **Applied 11/04/2026** (confirmation email, sent by Luan) | **Top pick #3** |
 | Inter Miami, Community Intern | **Applied 11/04/2026** (confirmation email, sent by Luan) | Paylocity 4592383 returns JobNotFound |
@@ -25,8 +25,16 @@
 | F1 Miami GP, 2027 MIA Academy Internship | Closed (verified 12/08) | TeamWork: closed to new applications |
 | Citi, Wealth – LATAM Summer Analyst 2027 | Closed (verified 12/08) | 404 |
 | Sony Music, Summer 2027 Internship (Miami) | Skipped | Open until Jan 15, 2027 but requires fluent Spanish |
-| Nucor, Operations & Sales Rotating Internship Summer 2027 (Opa-locka) | Unverified | Site not reachable from session |
-| Southern Glazer's, Summer 2027 Corporate Communications (Miami) | Unverified | Site not reachable from session |
+| NFL, 2027 Undergraduate Summer Intern (NY) | Found – not applied | ✅ verified open 12/11; deadline **Dec 22, 2026**; $26/hr; GPA ≥ 3.0 |
+| NFL, 2027 Undergraduate Summer Intern (CA) | Found – not applied | ✅ verified open 12/11; deadline Dec 22, 2026; $26/hr |
+| General Matter, Summer 2027 BD Internship (Los Angeles) | Found – not applied | ✅ verified open 12/11; $28–36/hr |
+| TikTok, LATAM Ad Product Strategy & Ops Intern 2027 Summer (São Paulo) | Found – not applied | ✅ verified open 12/11; would be 2nd/last TikTok app |
+| Protective, 2027 Sales Summer Internship (Birmingham, AL) | Found – not applied | ✅ verified open 12/11; $21/hr |
+| Mission Critical Group, 2027 Summer Internship | Found – not applied | ✅ verified open 12/11 |
+| Commonwealth Fusion Systems, Business Strategy Intern Summer 2027 (MA) | Found – not applied | ✅ verified open 12/11; ⚠️ "authorized for any employer" |
+| Baptist Health, Undergraduate Intern Marketing PR (Coral Gables, per diem) | Found – not applied | ✅ verified open 12/11; $18/hr |
+| Nucor, Operations & Sales Rotating Internship Summer 2027 (Opa-locka) | Closed (verified 12/11) | Position filled |
+| Southern Glazer's, Summer 2027 Corporate Communications (Miami) | Closed (verified 12/11) | Position filled |
 
 **Note (12/08):** Gmail shows 11 Inter Miami Sprint Season applications sent 11/04/2026 (Communications, HR, Guest Services, BI, BI Software Dev, Operations, Community, Partnership Activation, Partnership Development, Foundation, IT). Plus Jr. Analyst BI and Director, Digital Marketing on 09/19/2026.
 
