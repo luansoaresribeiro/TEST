@@ -35,6 +35,9 @@
 | Baptist Health, Undergraduate Intern Marketing PR (Coral Gables, per diem) | Found – not applied | ✅ verified open 12/11; $18/hr |
 | Nucor, Operations & Sales Rotating Internship Summer 2027 (Opa-locka) | Closed (verified 12/11) | Position filled |
 | Southern Glazer's, Summer 2027 Corporate Communications (Miami) | Closed (verified 12/11) | Position filled |
+| FIFA Women's World Cup 2027 (FIFA27, Rio de Janeiro), Social Partnerships Coordinator | Found – not applied | ✅ verified open 12/11; fixed-term full-time in Brazil; right to work in Brazil + PT/EN; start date not stated; jobs.fifa.com/en/postings/9ae2df35-1e87-45f8-9547-114c3bc1fd41 |
+| FIFA27 (Rio), Team Services Venue Officer (Coordenador de Serviços às Equipes) | Found – not applied | ✅ verified open 12/11; football background fit; jobs.fifa.com/en/postings/0a681d53-7657-4d26-945f-5001647419b4 |
+| FIFA27 (Rio), Accommodation / Workforce Planning & Ops / Recruitment / Accreditation Client Group Coordinator | Found – not applied | ✅ verified open 12/11; coordinator level; check start dates vs. his summer availability |
 
 **Note (12/08):** Gmail shows 11 Inter Miami Sprint Season applications sent 11/04/2026 (Communications, HR, Guest Services, BI, BI Software Dev, Operations, Community, Partnership Activation, Partnership Development, Foundation, IT). Plus Jr. Analyst BI and Director, Digital Marketing on 09/19/2026.
 
