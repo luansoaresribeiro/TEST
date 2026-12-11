@@ -25,19 +25,23 @@
 | F1 Miami GP, 2027 MIA Academy Internship | Closed (verified 12/08) | TeamWork: closed to new applications |
 | Citi, Wealth – LATAM Summer Analyst 2027 | Closed (verified 12/08) | 404 |
 | Sony Music, Summer 2027 Internship (Miami) | Skipped | Open until Jan 15, 2027 but requires fluent Spanish |
-| NFL, 2027 Undergraduate Summer Intern (NY) | Found – not applied | ✅ verified open 12/11; deadline **Dec 22, 2026**; $26/hr; GPA ≥ 3.0 |
-| NFL, 2027 Undergraduate Summer Intern (CA) | Found – not applied | ✅ verified open 12/11; deadline Dec 22, 2026; $26/hr |
-| General Matter, Summer 2027 BD Internship (Los Angeles) | Found – not applied | ✅ verified open 12/11; $28–36/hr |
-| TikTok, LATAM Ad Product Strategy & Ops Intern 2027 Summer (São Paulo) | Found – not applied | ✅ verified open 12/11; would be 2nd/last TikTok app |
-| Protective, 2027 Sales Summer Internship (Birmingham, AL) | Found – not applied | ✅ verified open 12/11; $21/hr |
-| Mission Critical Group, 2027 Summer Internship | Found – not applied | ✅ verified open 12/11 |
-| Commonwealth Fusion Systems, Business Strategy Intern Summer 2027 (MA) | Found – not applied | ✅ verified open 12/11; ⚠️ "authorized for any employer" |
-| Baptist Health, Undergraduate Intern Marketing PR (Coral Gables, per diem) | Found – not applied | ✅ verified open 12/11; $18/hr |
+| NFL, 2027 Undergraduate Summer Intern (NY) | ❌ Not eligible (12/11) | Form states no sponsorship of any kind, explicitly including CPT/OPT |
+| NFL, 2027 Undergraduate Summer Intern (CA) | ❌ Not eligible (12/11) | Same NFL form: no CPT/OPT support |
+| General Matter, Summer 2027 BD Internship (Los Angeles) | ❌ Not eligible (12/11) | Export-controlled: requires U.S. person status (citizen/green card/refugee/asylee) |
+| TikTok, LATAM Ad Product Strategy & Ops Intern 2027 Summer (São Paulo) | Resume + CL built 12/11, awaiting Luan's approval + submit (login portal) | ✅ verified open 12/11; 2nd/last TikTok app; kit: output/KIT_BATCH_2026-12-11.md |
+| Protective, 2027 Sales Summer Internship (Birmingham, AL) | Resume + CL built 12/11, awaiting approval | ✅ verified open 12/11; $21/hr; Lever form has hCaptcha → Luan submits with kit |
+| Mission Critical Group, 2027 Summer Internship (Finance & Accounting) | Resume + CL built 12/11, awaiting approval | ✅ verified open 12/11; SmartRecruiters form not reachable from here → Luan submits with kit |
+| Commonwealth Fusion Systems, Business Strategy Intern Summer 2027 (MA) | ❌ Not eligible (12/11) | Requires authorization "for any employer" (CPT is employer-specific) + export control |
+| Baptist Health, Undergraduate Intern Marketing PR (Coral Gables, per diem) | Resume + CL built 12/11, awaiting approval | ✅ verified open 12/11; $18/hr; Taleo account → Luan submits with kit |
 | Nucor, Operations & Sales Rotating Internship Summer 2027 (Opa-locka) | Closed (verified 12/11) | Position filled |
 | Southern Glazer's, Summer 2027 Corporate Communications (Miami) | Closed (verified 12/11) | Position filled |
-| FIFA Women's World Cup 2027 (FIFA27, Rio de Janeiro), Social Partnerships Coordinator | Found – not applied | ✅ verified open 12/11; fixed-term full-time in Brazil; right to work in Brazil + PT/EN; start date not stated; jobs.fifa.com/en/postings/9ae2df35-1e87-45f8-9547-114c3bc1fd41 |
-| FIFA27 (Rio), Team Services Venue Officer (Coordenador de Serviços às Equipes) | Found – not applied | ✅ verified open 12/11; football background fit; jobs.fifa.com/en/postings/0a681d53-7657-4d26-945f-5001647419b4 |
-| FIFA27 (Rio), Accommodation / Workforce Planning & Ops / Recruitment / Accreditation Client Group Coordinator | Found – not applied | ✅ verified open 12/11; coordinator level; check start dates vs. his summer availability |
+| FIFA27 (Rio), Social Partnerships Coordinator – 8 Host Cities | Resume + CL built 12/11, awaiting approval | ✅ verified open 12/11; Pinpoint form (simple) → Claude can submit once app.pinpointhq.com is allowed; jobs.fifa.com/en/postings/9ae2df35-1e87-45f8-9547-114c3bc1fd41 |
+| FIFA27 (Rio), Team Services Venue Officer | Resume + CL built 12/11, awaiting approval | ⚠️ requires valid Brazilian driver's license (CNH); senior on-site role; jobs.fifa.com/en/postings/0a681d53-7657-4d26-945f-5001647419b4 |
+| FIFA27 (Rio), Accommodation Coordinator | Resume + CL built 12/11, awaiting approval | jobs.fifa.com/en/postings/fe626fe2-b64b-478b-9fde-b389d72e375d |
+| FIFA27 (Rio), Workforce Planning & Operations Coordinator | Resume + CL built 12/11, awaiting approval | jobs.fifa.com/en/postings/d62a1b35-e7ba-41cc-9137-77fabe271258 |
+| FIFA27 (Rio), Accreditation Client Group Coordinator | Resume + CL built 12/11, awaiting approval | asks 1–2 yrs client-facing/event ops; jobs.fifa.com/en/postings/674192d3-6142-498b-8517-57554a59d834 |
+| FIFA27 (Rio), Recruitment Coordinator | Resume + CL built 12/11, awaiting approval | asks HR/ATS experience (he has none; CL says so); jobs.fifa.com/en/postings/49feb333-945f-4cf6-b0d9-d63da57a13b6 |
+| FIFA27 (Rio), Volunteer Platform / Technical Services Contract / Security Institutional Relations Coordinators + all Manager roles | Skipped (12/11) | Need specific professional experience he doesn't have (volunteer-system mgmt, procurement/contracts, security/public sector) or 3+ yrs |
 
 **Note (12/08):** Gmail shows 11 Inter Miami Sprint Season applications sent 11/04/2026 (Communications, HR, Guest Services, BI, BI Software Dev, Operations, Community, Partnership Activation, Partnership Development, Foundation, IT). Plus Jr. Analyst BI and Director, Digital Marketing on 09/19/2026.
 
