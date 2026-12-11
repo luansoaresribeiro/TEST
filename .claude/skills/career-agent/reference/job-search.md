@@ -71,4 +71,7 @@ Then add new top picks to `tracker.md` with status "Found – not applied". Comm
 ## How to verify (this environment)
 - Session must run in the **"test (career agent)"** cloud environment (allows the main ATS hosts). Other employer hosts are blocked → "Couldn't verify" (or ask Luan to add the host).
 - Headless Chromium via Playwright, through the HTTPS proxy: `chromium.launch({ proxy: { server: process.env.HTTPS_PROXY } })`, `waitUntil: 'networkidle'`, then read `body` text for open/closed signals. Many ATS pages (TikTok, TeamWork, Paylocity) need JS; plain curl isn't enough.
+- Workday (`*.myworkdayjobs.com`) loads in Playwright once the myworkday/myworkdaycdn hosts are allowed (done 12/11). A redirect to "The page you are looking for doesn't exist" = closed.
+- TeamWork Online is behind a Cloudflare bot check that headless Chromium can't pass: list those under "Couldn't verify" and give Luan the link to open himself.
+- FIFA (jobs.fifa.com, Pinpoint ATS): read `https://jobs.fifa.com/postings.json` for the full list.
 - Paylocity: `Details/<id>` redirecting to `JobNotFound` = closed. TeamWork: "This job is closed to new applications" = closed.
