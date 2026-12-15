@@ -3,7 +3,7 @@
 | Company / Role | Status | Notes |
 |---|---|---|
 | Dolce & Gabbana Beauty, LatAm Influencer Marketing Intern | Resume built | Deadline was Nov 16, 2026; email HR.DGBeauty@dolcegabbana.it, subject "LATAM INFLUENCER MKT INTERN - LUAN RIBEIRO" |
-| Northwestern Mutual, College Financial Representative Intern | **Passed 1st interview (12/14/2026). Next round Thu 01/14/2027 ~2:30 PM (Luan to confirm time)** | Luan: "foi boa, passei para a próxima fase". Interview feedback is recorded by Luan in the Central de carreira page |
+| Northwestern Mutual, College Financial Representative Intern | **Passed 1st interview (12/14/2026). 2nd (In-Depth) interview Tue 01/12/2027 2:30 PM EST, Zoom (confirmed by recruiter email 12/14); complete the Culture Index questionnaire first (job title: Intern)** | Luan: "foi boa, passei para a próxima fase". Interview feedback is recorded by Luan in the Central de carreira page |
 | Inter Miami, Partnership Development Intern (Spring 2027) | **Applied 11/04/2026** (confirmation email, sent by Luan) | **Top pick #1**; Paylocity 4592285 now JobNotFound (verified 12/11) |
 | Inter Miami, Partnership Activation Intern | **Applied 11/04/2026** (confirmation email, sent by Luan) | **Top pick #2** |
 | Inter Miami, Operations Intern | **Applied 11/04/2026** (confirmation email, sent by Luan) | **Top pick #3** |
