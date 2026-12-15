@@ -3,7 +3,7 @@
 | Company / Role | Status | Notes |
 |---|---|---|
 | Dolce & Gabbana Beauty, LatAm Influencer Marketing Intern | Resume built | Deadline was Nov 16, 2026; email HR.DGBeauty@dolcegabbana.it, subject "LATAM INFLUENCER MKT INTERN - LUAN RIBEIRO" |
-| Northwestern Mutual, College Financial Representative Intern | **Interview Mon 12/14/2026 4:00 PM EST (Zoom)** | Complete the pre-call survey first (Job Position: Intern); details in Gmail from the recruiter |
+| Northwestern Mutual, College Financial Representative Intern | **Passed 1st interview (12/14/2026). Next round Thu 01/14/2027 ~2:30 PM (Luan to confirm time)** | Luan: "foi boa, passei para a próxima fase". Interview feedback is recorded by Luan in the Central de carreira page |
 | Inter Miami, Partnership Development Intern (Spring 2027) | **Applied 11/04/2026** (confirmation email, sent by Luan) | **Top pick #1**; Paylocity 4592285 now JobNotFound (verified 12/11) |
 | Inter Miami, Partnership Activation Intern | **Applied 11/04/2026** (confirmation email, sent by Luan) | **Top pick #2** |
 | Inter Miami, Operations Intern | **Applied 11/04/2026** (confirmation email, sent by Luan) | **Top pick #3** |
@@ -39,7 +39,7 @@
 | FIFA27 (Rio), Social Partnerships Coordinator – 8 Host Cities | **Applied 12/11/2026** (confirmation email, submitted by Claude with Luan\'s approval) | ✅ verified open 12/11; Pinpoint form (simple) → Claude can submit once app.pinpointhq.com is allowed; jobs.fifa.com/en/postings/9ae2df35-1e87-45f8-9547-114c3bc1fd41 |
 | FIFA27 (Rio), Team Services Venue Officer | **Applied 12/11/2026** (confirmation email, submitted by Claude with Luan\'s approval) | requires CNH (Luan has one); senior on-site role; jobs.fifa.com/en/postings/0a681d53-7657-4d26-945f-5001647419b4 |
 | FIFA27 (Rio), Accommodation Coordinator | **Applied 12/11/2026** (confirmation email, submitted by Claude with Luan\'s approval) | jobs.fifa.com/en/postings/fe626fe2-b64b-478b-9fde-b389d72e375d |
-| FIFA27 (Rio), Workforce Planning & Operations Coordinator | **Applied 12/11/2026** (confirmation email, submitted by Claude with Luan\'s approval) | jobs.fifa.com/en/postings/d62a1b35-e7ba-41cc-9137-77fabe271258 |
+| FIFA27 (Rio), Workforce Planning & Operations Coordinator | **Rejected 12/15/2026** (email from FIFA; was applied 12/11) | jobs.fifa.com/en/postings/d62a1b35-e7ba-41cc-9137-77fabe271258 |
 | FIFA27 (Rio), Accreditation Client Group Coordinator | **Applied 12/11/2026** (confirmation email, submitted by Claude with Luan\'s approval) | asks 1–2 yrs client-facing/event ops; jobs.fifa.com/en/postings/674192d3-6142-498b-8517-57554a59d834 |
 | FIFA27 (Rio), Recruitment Coordinator | **Applied 12/11/2026** (confirmation email, submitted by Claude with Luan\'s approval) | asks HR/ATS experience (he has none; CL says so); jobs.fifa.com/en/postings/49feb333-945f-4cf6-b0d9-d63da57a13b6 |
 | FIFA27 (Rio), Volunteer Platform / Technical Services Contract / Security Institutional Relations Coordinators + all Manager roles | Skipped (12/11) | Need specific professional experience he doesn't have (volunteer-system mgmt, procurement/contracts, security/public sector) or 3+ yrs |
