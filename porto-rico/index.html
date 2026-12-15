@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Porto Rico 16–23 dez</title>
-<meta name="claude:search" content="Roteiro de viagem editável de uma semana em Porto Rico, com dia a dia, deslocamentos de Uber, festas, orçamento por pessoa e checklist. Cada texto pode ser editado e salvo direto na página. Visual tropical em azul-mar, areia e vermelho-hibisco, com uma ilustração do litoral ao pôr do sol. Parecido com um planner ou guia de viagem.">
+<title>Viagens de fim de ano</title>
+<meta name="claude:search" content="Planner editável de duas viagens seguidas de fim de ano, Porto Rico e Nova York, com abas para cada uma: dia a dia, deslocamentos, festas, orçamento, ideias e checklist. Cada texto pode ser editado e salvo direto na página. Visual com ilustrações do litoral tropical ao pôr do sol e do skyline à noite. Parecido com um planner ou guia de viagem.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -47,6 +47,18 @@ body.editing [data-k]{background:rgba(255,196,0,.18);border-radius:4px;outline:1
 body.editing .x{display:inline-block}
 .add{display:none;margin-top:12px}
 body.editing .add{display:inline-block}
+.trips{display:flex;gap:4px;flex:none}
+.trips a{flex:none;text-decoration:none;font-weight:700;padding:10px 14px;border-radius:10px;color:var(--ink);border:1px solid var(--line)}
+.trips a[aria-current=page]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.bar .wrap{flex-wrap:wrap}
+.nyh{background:#0f1f3a}
+.nyh .facts span{color:#b9c6e4}
+.idea{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.idea .when{font-weight:700;color:var(--sea)}
+.idea .warn{font-size:14px;color:var(--hib)}
+.day.free{border-style:dashed;background:transparent}
+.day.ny-big{background:#0f1f3a;color:#eef2fb;border-color:#0f1f3a}
+.day.ny-big .lbl,.day.ny-big em{color:#b9c6e4}.day.ny-big .d strong{color:#ffb3bf}
 /* days */
 .days{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
 .day{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px}
@@ -109,6 +121,18 @@ footer a{color:#fff}
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
+<div class="bar">
+  <div class="wrap">
+    <div class="trips" role="tablist" aria-label="Viagens"><a href="#porto-rico" id="tab-pr">Porto Rico</a><a href="#nova-york" id="tab-ny">Nova York</a></div>
+    <nav aria-label="Seções" id="nav"></nav>
+    <div class="tools">
+      <span id="status" aria-live="polite"></span>
+      <button id="undo" hidden>Desfazer</button>
+      <button id="edit" class="pri">Editar</button>
+    </div>
+  </div>
+</div>
+<div id="v-pr">
 <header class="hero">
   <div class="wrap">
     <div>
@@ -150,19 +174,6 @@ footer a{color:#fff}
     </svg>
   </div>
 </header>
-
-<div class="bar">
-  <div class="wrap">
-    <nav aria-label="Seções">
-      <a href="#dias">Dia a dia</a><a href="#novos">Novos lugares</a><a href="#transporte">Uber</a><a href="#festas">Festas</a><a href="#orcamento">Orçamento</a><a href="#checklist">Antes de ir</a><a href="#fontes">Fontes</a>
-    </nav>
-    <div class="tools">
-      <span id="status" aria-live="polite"></span>
-      <button id="undo" hidden>Desfazer</button>
-      <button id="edit" class="pri">Editar</button>
-    </div>
-  </div>
-</div>
 
 <main>
 <section class="band" id="dias"><div class="wrap">
@@ -225,6 +236,81 @@ footer a{color:#fff}
   <p data-k="srcNote" id="srcNote"></p>
   <ul id="sources"></ul>
 </div></footer>
+</div>
+<div id="v-ny" hidden>
+<header class="hero nyh">
+  <div class="wrap">
+    <div>
+      <h1 id="ny-title">Nova York, 23 de dezembro a 5 de janeiro</h1>
+      <p data-k="ny.lead" id="ny-lead"></p>
+      <div class="facts" id="ny-facts"></div>
+    </div>
+    <svg viewBox="0 0 640 380" role="img" aria-label="Ilustração do skyline de Manhattan à noite, com neve, a árvore de Natal e fogos de Ano Novo">
+      <defs><linearGradient id="nsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1730"/><stop offset="1" stop-color="#2c3f75"/></linearGradient></defs>
+      <rect width="640" height="380" fill="url(#nsky)"/>
+      <g stroke-width="3" stroke-linecap="round" fill="none">
+        <path d="M500 90l0-34M500 90l26-22M500 90l34 2M500 90l24 24M500 90l-2 34M500 90l-26 22M500 90l-32-4M500 90l-22-26" stroke="#ff5c72"/>
+        <path d="M410 60l0-22M410 60l18-12M410 60l22 4M410 60l14 16M410 60l-16 14M410 60l-20-6M410 60l-12-18" stroke="#ffd38a"/>
+      </g>
+      <circle cx="120" cy="70" r="26" fill="#e9eefb"/><circle cx="132" cy="62" r="24" fill="#16244a"/>
+      <g fill="#1b2a52">
+        <rect x="0" y="210" width="60" height="170"/><rect x="60" y="180" width="44" height="200"/><rect x="104" y="230" width="50" height="150"/>
+        <rect x="420" y="200" width="56" height="180"/><rect x="476" y="160" width="40" height="220"/><rect x="516" y="220" width="70" height="160"/><rect x="586" y="190" width="54" height="190"/>
+      </g>
+      <g fill="#263a6e">
+        <path d="M250 380V150l14-10 14 10v230z"/><path d="M258 140l6-40 6 40z"/>
+        <rect x="160" y="200" width="70" height="180"/><path d="M330 380V120h40v260z"/><path d="M340 120l10-36 10 36z"/>
+      </g>
+      <g fill="#ffd38a" opacity=".85">
+        <rect x="170" y="214" width="8" height="10"/><rect x="190" y="214" width="8" height="10"/><rect x="210" y="234" width="8" height="10"/><rect x="170" y="254" width="8" height="10"/>
+        <rect x="340" y="140" width="6" height="10"/><rect x="356" y="160" width="6" height="10"/><rect x="340" y="190" width="6" height="10"/><rect x="356" y="230" width="6" height="10"/>
+        <rect x="486" y="180" width="6" height="10"/><rect x="500" y="210" width="6" height="10"/><rect x="72" y="200" width="6" height="10"/><rect x="86" y="240" width="6" height="10"/>
+        <rect x="260" y="170" width="6" height="8"/><rect x="260" y="200" width="6" height="8"/>
+      </g>
+      <path d="M0 380v-40c80-14 160-18 240-12 120 8 260 10 400-6v58z" fill="#e9eefb"/>
+      <path d="M296 348l-34-18h12l-24-22h12l-20-24h10l-6-14 52 78z" fill="#1f6b48"/>
+      <path d="M282 348h28l-8-18-4-56-6 2 4 54z" fill="#2f8a5c"/>
+      <path d="M284 262l3 7 7 1-5 5 1 7-6-4-6 4 1-7-5-5 7-1z" fill="#ffd38a"/>
+      <rect x="292" y="346" width="10" height="12" fill="#6b3d22"/>
+      <g fill="#ff5c72"><circle cx="276" cy="318" r="3"/><circle cx="300" cy="306" r="3"/><circle cx="282" cy="294" r="3"/><circle cx="306" cy="330" r="3"/></g>
+      <g fill="#fff" opacity=".9"><circle cx="40" cy="120" r="2"/><circle cx="210" cy="90" r="2"/><circle cx="380" cy="110" r="2"/><circle cx="600" cy="130" r="2"/><circle cx="150" cy="160" r="2"/><circle cx="560" cy="60" r="2"/><circle cx="460" cy="140" r="2"/></g>
+      <text x="290" y="374" fill="#0f1f3a" font-family="Figtree,sans-serif" font-size="13" font-weight="700" text-anchor="middle">Rockefeller</text>
+      <text x="500" y="146" fill="#fff" font-family="Figtree,sans-serif" font-size="13" font-weight="700" text-anchor="middle">31/12</text>
+    </svg>
+  </div>
+</header>
+<main>
+<section class="band" id="ny-dias"><div class="wrap">
+  <h2>Dois marcos fixos: Natal (25) e Réveillon (31)</h2>
+  <p class="sub" data-k="ny.daysNote" id="ny-daysNote"></p>
+  <div class="days" id="ny-days"></div>
+  <button class="add" data-add="ny.days">+ Adicionar dia</button>
+</div></section>
+<section class="band" id="ny-reveillon" style="background:var(--sand)"><div class="wrap">
+  <h2>Réveillon: três caminhos, decidir antes</h2>
+  <p class="sub" data-k="ny.nyeNote" id="ny-nyeNote"></p>
+  <div class="places" id="ny-nye"></div>
+  <button class="add" data-add="ny.nye">+ Adicionar opção</button>
+</div></section>
+<section class="band" id="ny-ideias"><div class="wrap">
+  <h2>Ideias para encaixar nos dias livres</h2>
+  <p class="sub">Coisas da temporada com data para acabar, e o estilo da viagem: festa à noite, pouco passeio de turista.</p>
+  <div class="places" id="ny-ideas"></div>
+  <button class="add" data-add="ny.ideas">+ Adicionar ideia</button>
+</div></section>
+<section class="band" id="ny-decidir" style="background:var(--sand)"><div class="wrap">
+  <h2 id="ny-chkTitle">A decidir</h2>
+  <div class="prog"><i id="ny-prog"></i></div>
+  <div class="checks" id="ny-checks"></div>
+  <button class="add" data-add="ny.checks">+ Adicionar tarefa</button>
+</div></section>
+</main>
+<footer class="band" id="ny-fontes"><div class="wrap">
+  <h3>Fontes</h3>
+  <p data-k="ny.srcNote" id="ny-srcNote"></p>
+  <ul id="ny-sources"></ul>
+</div></footer>
+</div>
 
 <script type="application/json" id="state">{"v":1,
 "facts":[["8 dias","16 a 23 de dezembro"],["0 carros","Uber e tour"],["2 noites","de festa em San Juan"],["$500–700","por pessoa, sem Airbnb e passagem"]],
@@ -281,14 +367,59 @@ footer a{color:#fff}
 {"t":"Levar dinheiro vivo (Culebra, kioskos), sapato de água, protetor solar e documento (algumas baladas pedem 21+)","ok":false}],
 "srcNote":"Preços e horários conferidos em 14/12/2026 e podem mudar. Roteiro original de 14/12/2026.",
 "sources":["Uber em Fajardo: preços médios das corridas","Uber de Las Croabas até San Juan","Las Casitas Village: localização e o que tem perto","Navidad en La Placita, 18/12","Vida noturna em San Juan","El Yunque: condições atuais","Ferry para Culebra: preços e regras (puertoricoferry.com)","Flamenco Beach: entrada e horários","Aluguel de carro em San Juan: preços de dezembro"]
+,
+"ny":{
+"lead":"Segunda parte da viagem, com o Breno, direto de Porto Rico. Primeiro rascunho: os marcos fixos estão no lugar, o resto é para preencher juntos.",
+"facts":[["13 noites","23 dez a 5 jan"],["~0°C","frio de inverno, roupa de neve"],["Natal + Réveillon","as duas noites grandes"],["A definir","hospedagem e orçamento"]],
+"daysNote":"Dias sem plano estão tracejados. Dia 25 muita coisa fecha; dia 31 é o centro da viagem.",
+"days":[
+{"d":"23","w":"Qua","day":"Voo SJU → Nova York (mesmo dia da saída de Porto Rico), check-in","night":"Descanso, comer perto da hospedagem","cost":"","big":false},
+{"d":"24","w":"Qui","day":"Vitrines da 5ª Avenida, árvore do Rockefeller; mercado de Union Square fecha às 16h","night":"Ceia de Natal (reservar restaurante)","cost":"","big":true},
+{"d":"25","w":"Sex","day":"Natal: muita loja e restaurante fecha. Dia lento, árvore e patinação","night":"Tranquilo","cost":"","big":true},
+{"d":"26","w":"Sáb","day":"Bryant Park Winter Village e Midtown","night":"Bares e balada (sábado)","cost":"","big":false},
+{"d":"27","w":"Dom","day":"Brooklyn: Williamsburg","night":"Bares de Williamsburg","cost":"","big":false},
+{"d":"28","w":"Seg","day":"Livre","night":"","cost":"","big":false},
+{"d":"29","w":"Ter","day":"Livre","night":"","cost":"","big":false},
+{"d":"30","w":"Qua","day":"Livre, guardar energia","night":"Noite leve antes do Réveillon","cost":"","big":false},
+{"d":"31","w":"Qui","day":"Descanso, comer bem, se agasalhar","night":"Réveillon (ver opções abaixo)","cost":"","big":true},
+{"d":"1","w":"Sex","day":"Ressaca, brunch","night":"Livre","cost":"","big":false},
+{"d":"2","w":"Sáb","day":"Livre","night":"Balada (sábado)","cost":"","big":false},
+{"d":"3","w":"Dom","day":"Último dia do mercado de Bryant Park","night":"Livre","cost":"","big":false},
+{"d":"4","w":"Seg","day":"Livre, compras de última hora","night":"Última noite","cost":"","big":false},
+{"d":"5","w":"Ter","day":"Voo de volta","night":"—","cost":"","big":false}],
+"nyeNote":"As três são opções conhecidas; horários e regras mudam a cada ano, então confirmem mais perto da data.",
+"nye":[
+{"name":"Times Square (bola)","when":"Grátis, por ordem de chegada","what":"A clássica. Não existe ingresso para a rua: quem vende está enganando.","tips":["Chegar muitas horas antes","Frio abaixo de zero: camadas, gorro, luva","Sem banheiro e sem sair e voltar"],"warn":"Muitas horas em pé no frio: é a opção menos festa."},
+{"name":"Fogos no Prospect Park (Brooklyn)","when":"Grátis, Grand Army Plaza, música a partir de ~22h","what":"Festa ao ar livre com fogos à meia-noite, bem menos aperto que Times Square.","tips":["Dá para jantar e chegar depois das 22h","Depois, bares no Brooklyn"],"warn":"Confirmar horário no site do Prospect Park Alliance."},
+{"name":"Festa ou balada com ingresso","when":"Preço varia; compra antecipada","what":"Open bar ou balada com DJ, mais a cara da viagem.","tips":["Comparar opções com open bar","Ver onde fica em relação à hospedagem"],"warn":"Esgota e encarece perto da data: decidir logo."}],
+"ideas":[
+{"name":"Bryant Park Winter Village","when":"Mercado até 3 de janeiro","what":"Mercado de Natal com pista de patinação no meio de Midtown.","tips":["Bom para o dia 26 ou 3"],"warn":""},
+{"name":"Union Square Holiday Market","when":"Só até 24 de dezembro (fecha 16h)","what":"Mercado de Natal; só dá para pegar no dia 24.","tips":["Encaixar de manhã no dia 24"],"warn":""},
+{"name":"Árvore do Rockefeller Center","when":"Acesa até ~9 de janeiro","what":"A árvore e a pista de patinação, perto das vitrines da 5ª Avenida.","tips":["Ver à noite, com menos gente tarde"],"warn":""},
+{"name":"Noite em Lower East Side e Williamsburg","when":"Fins de semana","what":"Bares e baladas, no mesmo espírito das noites de San Juan.","tips":["Ver programação no Instagram das casas"],"warn":"Levar documento: 21+."}],
+"checks":[
+{"t":"Comprar voo San Juan → Nova York no dia 23 (horário que encaixe com a saída de Fajardo)","ok":false},
+{"t":"Definir hospedagem e bairro","ok":false},
+{"t":"Comprar voo de volta no dia 5","ok":false},
+{"t":"Decidir o Réveillon e comprar ingresso se for festa paga","ok":false},
+{"t":"Reservar a ceia do dia 24","ok":false},
+{"t":"Definir orçamento por pessoa","ok":false},
+{"t":"Levar roupa de frio (casaco, gorro, luva, bota) além da mala de praia","ok":false},
+{"t":"Metrô: pagar com cartão ou celular por aproximação na catraca","ok":false}],
+"srcNote":"Datas da temporada 2026 conferidas em 15/12/2026 e podem mudar.",
+"sources":["Bryant Park Winter Village 2026: 28/10 a 3/1 (Secret NYC, Time Out)","Union Square Holiday Market 2026: 12/11 a 24/12 (Secret NYC)","Árvore do Rockefeller Center 2026: acesa até ~9/1 (Time Out, NBC New York)","Réveillon em Times Square e Prospect Park (CBS New York, amNY)"]
+}
 }</script>
 
 <script>
 {
 const SRC = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
 const KEY = 'pr-roteiro-draft-v1';
-let S = JSON.parse(document.getElementById('state').textContent);
+const DEF = JSON.parse(document.getElementById('state').textContent);
+let S = JSON.parse(JSON.stringify(DEF));
 try { const d = localStorage.getItem(KEY); if (d) { const o = JSON.parse(d); if (o && o.v === 1) S = o; } } catch (e) {}
+if (!S.ny) S.ny = JSON.parse(JSON.stringify(DEF.ny));
+const get = p => p.split('.').reduce((o, k) => o[k], S);
 let editing = false, dirty = false, hist = [], art = null;
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -324,14 +455,63 @@ function render() {
     <div class="rng" aria-hidden="true"><i style="left:${(+b.lo || 0) / top * 100}%;width:${Math.max(1.5, ((+b.hi || 0) - (+b.lo || 0)) / top * 100)}%"></i></div>
     <span class="v">${editing ? `$<input id="lo${i}" data-n="budget.${i}.lo" inputmode="numeric" value="${esc(b.lo)}" aria-label="Mínimo">–<input id="hi${i}" data-n="budget.${i}.hi" inputmode="numeric" value="${esc(b.hi)}" aria-label="Máximo">` : `$${esc(b.lo)}${b.hi != b.lo ? '–' + esc(b.hi) : ''}`}</span>${X('budget', i)}</div>`).join('');
   sum();
-  $('checks').innerHTML = S.checks.map((c, i) => `<label class="check${c.ok ? ' done' : ''}"><input type="checkbox" id="ck${i}" data-ck="${i}"${c.ok ? ' checked' : ''}>${E(`checks.${i}.t`, c.t)}${X('checks', i)}</label>`).join('');
+  $('checks').innerHTML = S.checks.map((c, i) => `<label class="check${c.ok ? ' done' : ''}"><input type="checkbox" id="ck${i}" data-ck="checks.${i}"${c.ok ? ' checked' : ''}>${E(`checks.${i}.t`, c.t)}${X('checks', i)}</label>`).join('');
   prog();
   $('sources').innerHTML = S.sources.map((s, i) => `<li>${E(`sources.${i}`, s)}${X('sources', i)}</li>`).join('');
+  renderNY();
   document.querySelectorAll('[data-k]').forEach(el => {
     if (!editing) { el.removeAttribute('contenteditable'); return; }
     try { el.contentEditable = 'plaintext-only'; } catch (e) { el.contentEditable = 'true'; }
   });
 }
+function cards(path, list, cls) {
+  return list.map((p, i) => `<article class="${cls}">
+    <div style="display:flex;justify-content:space-between;gap:8px">${E(`${path}.${i}.name`, p.name, 'h3')}${X(path, i)}</div>
+    ${E(`${path}.${i}.when`, p.when, 'div', 'when')}
+    ${E(`${path}.${i}.what`, p.what, 'p')}
+    <ul style="margin:0;padding-left:18px">${p.tips.map((t, j) => `<li>${E(`${path}.${i}.tips.${j}`, t)}</li>`).join('')}</ul>
+    ${p.warn || editing ? E(`${path}.${i}.warn`, p.warn, 'div', 'warn') : ''}</article>`).join('');
+}
+function renderNY() {
+  const N = S.ny;
+  for (const k of ['lead', 'daysNote', 'nyeNote', 'srcNote']) $('ny-' + k).textContent = N[k];
+  $('ny-facts').innerHTML = N.facts.map((f, i) => `<div>${E(`ny.facts.${i}.0`, f[0], 'b')}${E(`ny.facts.${i}.1`, f[1])}</div>`).join('');
+  $('ny-days').innerHTML = N.days.map((d, i) => {
+    const free = /^livre/i.test(d.day) && !d.night;
+    return `<article class="day${d.big ? ' ny-big' : ''}${free ? ' free' : ''}">
+    <div class="d">${E(`ny.days.${i}.d`, d.d, 'strong')}${E(`ny.days.${i}.w`, d.w, 'em')}<span style="margin-left:auto">${X('ny.days', i)}</span></div>
+    <div><span class="lbl">De dia</span>${E(`ny.days.${i}.day`, d.day)}</div>
+    <div><span class="lbl">À noite</span>${E(`ny.days.${i}.night`, d.night)}</div>
+    ${d.cost || editing ? `<div class="cost">${E(`ny.days.${i}.cost`, d.cost)}</div>` : ''}</article>`; }).join('');
+  $('ny-nye').innerHTML = cards('ny.nye', N.nye, 'place');
+  $('ny-ideas').innerHTML = cards('ny.ideas', N.ideas, 'idea');
+  $('ny-checks').innerHTML = N.checks.map((c, i) => `<label class="check${c.ok ? ' done' : ''}"><input type="checkbox" id="nyck${i}" data-ck="ny.checks.${i}"${c.ok ? ' checked' : ''}>${E(`ny.checks.${i}.t`, c.t)}${X('ny.checks', i)}</label>`).join('');
+  const n = N.checks.filter(c => c.ok).length;
+  $('ny-prog').style.width = (N.checks.length ? n / N.checks.length * 100 : 0) + '%';
+  $('ny-chkTitle').textContent = `A decidir: ${n} de ${N.checks.length} feitos`;
+  $('ny-sources').innerHTML = N.sources.map((x, i) => `<li>${E(`ny.sources.${i}`, x)}${X('ny.sources', i)}</li>`).join('');
+}
+const NAV = {
+  pr: [['dias', 'Dia a dia'], ['novos', 'Novos lugares'], ['transporte', 'Uber'], ['festas', 'Festas'], ['orcamento', 'Orçamento'], ['checklist', 'Antes de ir'], ['fontes', 'Fontes']],
+  ny: [['ny-dias', 'Dia a dia'], ['ny-reveillon', 'Réveillon'], ['ny-ideias', 'Ideias'], ['ny-decidir', 'A decidir'], ['ny-fontes', 'Fontes']],
+};
+let view = '';
+function route() {
+  const h = location.hash.slice(1);
+  let v = view || 'pr';
+  if (h === 'nova-york' || h.startsWith('ny-')) v = 'ny';
+  else if (h === 'porto-rico' || NAV.pr.some(n => n[0] === h)) v = 'pr';
+  if (v !== view) {
+    view = v;
+    $('v-pr').hidden = v !== 'pr'; $('v-ny').hidden = v !== 'ny';
+    $('tab-pr').toggleAttribute('aria-current', false); $('tab-ny').toggleAttribute('aria-current', false);
+    $('tab-' + v).setAttribute('aria-current', 'page');
+    $('nav').innerHTML = NAV[v].map(n => `<a href="#${n[0]}">${n[1]}</a>`).join('');
+    if (h === 'nova-york' || h === 'porto-rico') scrollTo(0, 0);
+  }
+  if (h && h !== 'nova-york' && h !== 'porto-rico') document.getElementById(h)?.scrollIntoView();
+}
+addEventListener('hashchange', route);
 function sum() {
   const lo = S.budget.reduce((a, b) => a + (+b.lo || 0), 0), hi = S.budget.reduce((a, b) => a + (+b.hi || 0), 0);
   $('sum').textContent = lo === hi ? `$${lo}` : `$${lo}–${hi}`;
@@ -358,10 +538,12 @@ document.addEventListener('input', e => {
 document.addEventListener('focusout', e => { if (e.target.dataset?.n) render(); });
 document.addEventListener('change', e => {
   const i = e.target.dataset.ck;
-  if (i != null) { snap(); S.checks[i].ok = e.target.checked; render(); changed(); if (!editing) save(); }
+  if (i != null) { snap(); get(i).ok = e.target.checked; render(); changed(); if (!editing) save(); }
 });
 const blank = {
   days: () => ({ d: '', w: '', day: 'Novo dia', night: '', cost: '~$', big: false }),
+  nye: () => ({ name: 'Nova opção', when: 'Quando', what: 'O que é', tips: ['Dica'], warn: '' }),
+  ideas: () => ({ name: 'Nova ideia', when: 'Quando', what: 'O que é', tips: ['Dica'], warn: '' }),
   places: () => ({ name: 'Novo lugar', when: 'Quando', what: 'O que é', tips: ['Dica'], warn: 'O que confirmar' }),
   rides: () => ({ to: 'Destino', km: 10, t: '~min', full: '~$', pp: '~$' }),
   parties: () => ({ n: 'Nova festa', w: 'Quando', e: 'Entrada' }),
@@ -370,8 +552,8 @@ const blank = {
 };
 document.addEventListener('click', e => {
   const t = e.target.closest('button'); if (!t) return;
-  if (t.dataset.add) { snap(); S[t.dataset.add].push(blank[t.dataset.add]()); render(); changed(); }
-  if (t.dataset.del) { e.preventDefault(); snap(); S[t.dataset.del].splice(+t.dataset.i, 1); render(); changed(); }
+  if (t.dataset.add) { snap(); get(t.dataset.add).push(blank[t.dataset.add.split('.').pop()]()); render(); changed(); }
+  if (t.dataset.del) { e.preventDefault(); snap(); get(t.dataset.del).splice(+t.dataset.i, 1); render(); changed(); }
 });
 document.addEventListener('keydown', e => {
   if (e.key === 'Enter' && e.target.dataset?.k && !e.shiftKey) { e.preventDefault(); e.target.blur(); }
@@ -396,6 +578,7 @@ async function save() {
   }
 }
 render();
+route();
 window.claude?.use?.('artifact').then(a => { art = a; }).catch(() => {});
 }
 </script>
