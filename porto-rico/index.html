@@ -42,11 +42,26 @@ button.pri{background:var(--hib);border-color:var(--hib);color:#fff}
 button:focus-visible,a:focus-visible,[contenteditable]:focus-visible,input:focus-visible{outline:3px solid var(--sea);outline-offset:2px}
 .tools{display:flex;gap:8px;flex:none;align-items:center}
 #status{font-size:13px;color:var(--mute)}
-body.editing [data-k]{background:rgba(255,196,0,.18);border-radius:4px;outline:1px dashed var(--sea);outline-offset:1px;cursor:text}
-.x{display:none;border:0;background:none;color:var(--hib);min-height:32px;padding:0 6px;font-size:14px}
-body.editing .x{display:inline-block}
-.add{display:none;margin-top:12px}
-body.editing .add{display:inline-block}
+[data-k]{border-radius:4px;cursor:text;transition:background .15s}
+[data-k]:hover{background:rgba(255,196,0,.22);box-shadow:0 0 0 2px rgba(255,196,0,.22)}
+[data-k]:focus{background:rgba(255,196,0,.28);outline:2px solid var(--sea);outline-offset:2px}
+[data-k]:empty::before{content:'clique para escrever';opacity:.45;font-style:italic}
+.x{border:0;background:none;color:inherit;opacity:.45;min-height:32px;min-width:32px;padding:0 6px;font-size:15px;cursor:pointer}
+.x:hover,.x:focus-visible{opacity:1;color:var(--hib)}
+.x:disabled{opacity:.15;cursor:default}
+.add{margin-top:14px;border-style:dashed;background:transparent}
+.ctl{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:4px}
+.chip{min-height:36px;padding:0 12px;border-radius:99px;font-size:14px;border:1px solid currentColor;background:transparent;color:inherit;opacity:.75}
+.chip[aria-pressed=true]{background:var(--hib);border-color:var(--hib);color:#fff;opacity:1}
+.ctl select{font:16px Figtree,sans-serif;min-height:36px;border-radius:99px;padding:0 10px;border:1px solid currentColor;background:transparent;color:inherit;max-width:100%}
+.ctl select option{color:#0b2a30;background:#fff}
+.votes{font-size:13px;font-weight:700;opacity:.8}
+.hint{font-size:14px;color:var(--mute);padding:0 max(5vw,16px) 8px;max-width:1240px;margin:auto}
+#savebar{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:9;display:flex;gap:10px;align-items:center;background:#0b2a30;color:#fff;padding:8px 8px 8px 18px;border-radius:14px;box-shadow:0 8px 30px rgba(0,0,0,.3);max-width:calc(100% - 32px);flex-wrap:wrap}
+#savebar[hidden]{display:none}
+#savebar button{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
+#savebar button.pri{background:var(--hib);border-color:var(--hib)}
+.bitem input{width:76px}
 .trips{display:flex;gap:4px;flex:none}
 .trips a{flex:none;text-decoration:none;font-weight:700;padding:10px 14px;border-radius:10px;color:var(--ink);border:1px solid var(--line)}
 .trips a[aria-current=page]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
@@ -127,10 +142,9 @@ footer a{color:#fff}
     <nav aria-label="Seções" id="nav"></nav>
     <div class="tools">
       <span id="status" aria-live="polite"></span>
-      <button id="undo" hidden>Desfazer</button>
-      <button id="edit" class="pri">Editar</button>
     </div>
   </div>
+  <p class="hint">Tudo aqui é editável: clique em qualquer texto para mudar, marque o que cada um quer, encaixe lugares nos dias e salve.</p>
 </div>
 <div id="v-pr">
 <header class="hero">
@@ -312,6 +326,7 @@ footer a{color:#fff}
 </div></footer>
 </div>
 
+<div id="savebar" role="status" hidden><span id="sbtext">Alterações não salvas</span><button id="undo">Desfazer</button><button id="discard">Descartar</button><button id="edit" class="pri">Salvar</button></div>
 <script type="application/json" id="state">{"v":1,
 "facts":[["8 dias","16 a 23 de dezembro"],["0 carros","Uber e tour"],["2 noites","de festa em San Juan"],["$500–700","por pessoa, sem Airbnb e passagem"]],
 "base":"A base é o Las Casitas Village (1000 Av. El Conquistador, Fajardo), condomínio fechado no alto de um morro de ~90 m, logo acima do El Conquistador Resort. A pé só dá para ir ao restaurante Bono, na porta, e ao juice bar O.A.T.S. (~9 min). Para a praia é ladeira, então vamos de Uber. Valores da corrida inteira por trecho; dividindo em 2, cada um paga a metade.",
@@ -415,62 +430,86 @@ footer a{color:#fff}
 {
 const SRC = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
 const KEY = 'pr-roteiro-draft-v1';
-const DEF = JSON.parse(document.getElementById('state').textContent);
-let S = JSON.parse(JSON.stringify(DEF));
-try { const d = localStorage.getItem(KEY); if (d) { const o = JSON.parse(d); if (o && o.v === 1) S = o; } } catch (e) {}
+const RAW = document.getElementById('state').textContent;
+const DEF = JSON.parse(RAW);
+const BASE = (() => { let h = 0; for (let i = 0; i < RAW.length; i++) h = (h * 31 + RAW.charCodeAt(i)) | 0; return String(h); })();
+let S = JSON.parse(RAW);
+try {
+  const d = JSON.parse(localStorage.getItem(KEY) || 'null');
+  if (d && d.base === BASE && d.s && d.s.v === 1) S = d.s;
+  else localStorage.removeItem(KEY);
+} catch (e) {}
 if (!S.ny) S.ny = JSON.parse(JSON.stringify(DEF.ny));
-const get = p => p.split('.').reduce((o, k) => o[k], S);
-let editing = false, dirty = false, hist = [], art = null;
+if (!S.people) S.people = ['Luan', 'Breno'];
+let dirty = false, hist = [], art = null, edits = 0;
 const $ = id => document.getElementById(id);
+const get = p => p.split('.').reduce((o, k) => o[k], S);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const E = (k, v, tag = 'span', cls = '') => `<${tag} data-k="${k}"${cls ? ` class="${cls}"` : ''}>${esc(v)}</${tag}>`;
-const X = (list, i) => `<button class="x" data-del="${list}" data-i="${i}" aria-label="Remover">✕</button>`;
-const num = s => { const m = String(s).match(/\$(\d+)(?:[–-](\d+))?/); return m ? [ +m[1], +(m[2] || m[1]) ] : null; };
+const X = (list, i) => `<button class="x" data-del="${list}" data-i="${i}" aria-label="Remover" title="Remover">✕</button>`;
 
-function render() {
-  $('facts').innerHTML = S.facts.map((f, i) => `<div>${E(`facts.${i}.0`, f[0], 'b')}${E(`facts.${i}.1`, f[1])}</div>`).join('');
-  $('days').innerHTML = S.days.map((d, i) => `<article class="day${d.big ? ' big' : ''}">
-    <div class="d">${E(`days.${i}.d`, d.d, 'strong')}${E(`days.${i}.w`, d.w, 'em')}${d.big ? '<span class="tag">San Juan</span>' : ''}<span style="margin-left:auto">${X('days', i)}</span></div>
-    <div><span class="lbl">De dia</span>${E(`days.${i}.day`, d.day)}</div>
-    <div><span class="lbl">À noite</span>${E(`days.${i}.night`, d.night)}</div>
-    <div class="cost">${E(`days.${i}.cost`, d.cost)}</div></article>`).join('');
-  $('falls').innerHTML = '<ol style="margin:0;padding-left:20px">' + S.falls.map((f, i) => `<li>${E(`falls.${i}`, f)}</li>`).join('') + '</ol>';
-  for (const k of ['culebra', 'biobay', 'base', 'car', 'partyTip', 'budgetNote', 'save', 'srcNote']) $(k).textContent = S[k];
-  $('places').innerHTML = S.places.map((p, i) => `<article class="place">
-    <div style="display:flex;justify-content:space-between;gap:8px">${E(`places.${i}.name`, p.name, 'h3')}${X('places', i)}</div>
-    ${E(`places.${i}.when`, p.when, 'div', 'when')}
-    ${E(`places.${i}.what`, p.what, 'p')}
-    <ul>${p.tips.map((t, j) => `<li>${E(`places.${i}.tips.${j}`, t)}</li>`).join('')}</ul>
-    ${E(`places.${i}.warn`, p.warn, 'div', 'warn')}</article>`).join('');
-  const mx = Math.max(...S.rides.map(r => +r.km || 0), 1);
-  $('rides').innerHTML = S.rides.map((r, i) => `<div class="row">
-    <div>${E(`rides.${i}.to`, r.to, 'strong')}</div>
-    <div class="track" title="${esc(r.km)} km"><div class="fill" style="width:${Math.max(3, (+r.km || 0) / mx * 100)}%"></div></div>
-    <div>${E(`rides.${i}.km`, r.km)} km · ${E(`rides.${i}.t`, r.t)}<small>corrida ${E(`rides.${i}.full`, r.full)}</small></div>
-    <div class="pp">${E(`rides.${i}.pp`, r.pp)}<small>por pessoa</small></div>${X('rides', i)}</div>`).join('');
-  $('parties').innerHTML = S.parties.map((p, i) => `<tr><td>${E(`parties.${i}.n`, p.n, 'strong')}</td><td>${E(`parties.${i}.w`, p.w)}</td><td>${E(`parties.${i}.e`, p.e)}</td><td>${X('parties', i)}</td></tr>`).join('');
-  const top = Math.max(...S.budget.map(b => +b.hi || 0), 1);
-  $('budget').innerHTML = S.budget.map((b, i) => `<div class="bitem">
-    <div>${E(`budget.${i}.i`, b.i, 'strong')}${b.n || editing ? `<small style="display:block;color:var(--mute)">${E(`budget.${i}.n`, b.n)}</small>` : ''}</div>
-    <div class="rng" aria-hidden="true"><i style="left:${(+b.lo || 0) / top * 100}%;width:${Math.max(1.5, ((+b.hi || 0) - (+b.lo || 0)) / top * 100)}%"></i></div>
-    <span class="v">${editing ? `$<input id="lo${i}" data-n="budget.${i}.lo" inputmode="numeric" value="${esc(b.lo)}" aria-label="Mínimo">–<input id="hi${i}" data-n="budget.${i}.hi" inputmode="numeric" value="${esc(b.hi)}" aria-label="Máximo">` : `$${esc(b.lo)}${b.hi != b.lo ? '–' + esc(b.hi) : ''}`}</span>${X('budget', i)}</div>`).join('');
-  sum();
-  $('checks').innerHTML = S.checks.map((c, i) => `<label class="check${c.ok ? ' done' : ''}"><input type="checkbox" id="ck${i}" data-ck="checks.${i}"${c.ok ? ' checked' : ''}>${E(`checks.${i}.t`, c.t)}${X('checks', i)}</label>`).join('');
-  prog();
-  $('sources').innerHTML = S.sources.map((s, i) => `<li>${E(`sources.${i}`, s)}${X('sources', i)}</li>`).join('');
-  renderNY();
-  document.querySelectorAll('[data-k]').forEach(el => {
-    if (!editing) { el.removeAttribute('contenteditable'); return; }
-    try { el.contentEditable = 'plaintext-only'; } catch (e) { el.contentEditable = 'true'; }
-  });
+function dayCtl(path, i, d, n) {
+  return `<div class="ctl">
+    <button class="chip" data-star="${path}.${i}" aria-pressed="${!!d.big}">Destaque</button>
+    <button class="x" data-mv="${path}" data-i="${i}" data-dir="-1" aria-label="Mover para antes" title="Mover para antes"${i ? '' : ' disabled'}>←</button>
+    <button class="x" data-mv="${path}" data-i="${i}" data-dir="1" aria-label="Mover para depois" title="Mover para depois"${i < n - 1 ? '' : ' disabled'}>→</button>
+    <span style="margin-left:auto">${X(path, i)}</span></div>`;
 }
-function cards(path, list, cls) {
-  return list.map((p, i) => `<article class="${cls}">
+function placeCards(path, list, cls, daysPath) {
+  const days = get(daysPath);
+  return list.map((p, i) => {
+    p.votes ||= {};
+    const yes = S.people.filter(n => p.votes[n]);
+    return `<article class="${cls}">
     <div style="display:flex;justify-content:space-between;gap:8px">${E(`${path}.${i}.name`, p.name, 'h3')}${X(path, i)}</div>
     ${E(`${path}.${i}.when`, p.when, 'div', 'when')}
     ${E(`${path}.${i}.what`, p.what, 'p')}
     <ul style="margin:0;padding-left:18px">${p.tips.map((t, j) => `<li>${E(`${path}.${i}.tips.${j}`, t)}</li>`).join('')}</ul>
-    ${p.warn || editing ? E(`${path}.${i}.warn`, p.warn, 'div', 'warn') : ''}</article>`).join('');
+    <button class="x" style="align-self:flex-start;opacity:.7" data-tip="${path}.${i}">+ dica</button>
+    ${E(`${path}.${i}.warn`, p.warn, 'div', 'warn')}
+    <div class="ctl">${S.people.map(n => `<button class="chip" data-vote="${path}.${i}" data-who="${esc(n)}" aria-pressed="${!!p.votes[n]}">${esc(n)} quer</button>`).join('')}
+      <span class="votes">${yes.length === S.people.length ? 'Os dois querem' : ''}</span></div>
+    <div class="ctl"><select id="fit-${path.replace(/\./g, '-')}-${i}" data-fit="${path}.${i}" data-days="${daysPath}" aria-label="Encaixar ${esc(p.name)} num dia">
+      <option value="">Encaixar num dia…</option>${days.map((d, j) => `<option value="${j}">${esc(d.w)} ${esc(d.d)}: ${esc(String(d.day).slice(0, 34))}</option>`).join('')}</select></div>
+    </article>`; }).join('');
+}
+function checks(path, list) {
+  return list.map((c, i) => `<label class="check${c.ok ? ' done' : ''}"><input type="checkbox" id="ck-${path.replace(/\./g, '-')}-${i}" data-ck="${path}.${i}"${c.ok ? ' checked' : ''}>${E(`${path}.${i}.t`, c.t)}<span style="margin-left:auto">${X(path, i)}</span></label>`).join('');
+}
+function render() {
+  $('facts').innerHTML = S.facts.map((f, i) => `<div>${E(`facts.${i}.0`, f[0], 'b')}${E(`facts.${i}.1`, f[1])}</div>`).join('');
+  $('days').innerHTML = S.days.map((d, i) => `<article class="day${d.big ? ' big' : ''}">
+    <div class="d">${E(`days.${i}.d`, d.d, 'strong')}${E(`days.${i}.w`, d.w, 'em')}</div>
+    <div><span class="lbl">De dia</span>${E(`days.${i}.day`, d.day)}</div>
+    <div><span class="lbl">À noite</span>${E(`days.${i}.night`, d.night)}</div>
+    <div class="cost">${E(`days.${i}.cost`, d.cost)}</div>${dayCtl('days', i, d, S.days.length)}</article>`).join('');
+  $('falls').innerHTML = '<ol style="margin:0;padding-left:20px">' + S.falls.map((f, i) => `<li>${E(`falls.${i}`, f)} ${X('falls', i)}</li>`).join('') + '</ol><button class="x" style="opacity:.7" data-tipl="falls">+ passo</button>';
+  for (const k of ['culebra', 'biobay', 'base', 'car', 'partyTip', 'budgetNote', 'save', 'srcNote']) $(k).textContent = S[k];
+  $('places').innerHTML = placeCards('places', S.places, 'place', 'days');
+  const mx = Math.max(...S.rides.map(r => +r.km || 0), 1);
+  $('rides').innerHTML = S.rides.map((r, i) => `<div class="row">
+    <div>${E(`rides.${i}.to`, r.to, 'strong')}</div>
+    <div class="track"><div class="fill" style="width:${Math.max(3, (+r.km || 0) / mx * 100)}%"></div></div>
+    <div>${E(`rides.${i}.km`, r.km)} km · ${E(`rides.${i}.t`, r.t)}<small>corrida ${E(`rides.${i}.full`, r.full)}</small></div>
+    <div class="pp">${E(`rides.${i}.pp`, r.pp)}<small>por pessoa</small></div>${X('rides', i)}</div>`).join('');
+  $('parties').innerHTML = S.parties.map((p, i) => `<tr><td>${E(`parties.${i}.n`, p.n, 'strong')}</td><td>${E(`parties.${i}.w`, p.w)}</td><td>${E(`parties.${i}.e`, p.e)}</td><td>${X('parties', i)}</td></tr>`).join('');
+  budget();
+  $('checks').innerHTML = checks('checks', S.checks);
+  prog();
+  $('sources').innerHTML = S.sources.map((x, i) => `<li>${E(`sources.${i}`, x)}${X('sources', i)}</li>`).join('');
+  renderNY();
+  document.querySelectorAll('[data-k]').forEach(el => {
+    try { el.contentEditable = 'plaintext-only'; } catch (e) { el.contentEditable = 'true'; }
+    el.spellcheck = false;
+  });
+}
+function budget() {
+  const top = Math.max(...S.budget.map(b => +b.hi || 0), 1);
+  $('budget').innerHTML = S.budget.map((b, i) => `<div class="bitem">
+    <div>${E(`budget.${i}.i`, b.i, 'strong')}<small style="display:block;color:var(--mute)">${E(`budget.${i}.n`, b.n)}</small></div>
+    <div class="rng" aria-hidden="true"><i id="rng${i}" style="left:${(+b.lo || 0) / top * 100}%;width:${Math.max(1.5, ((+b.hi || 0) - (+b.lo || 0)) / top * 100)}%"></i></div>
+    <span class="v">$<input type="number" min="0" step="5" id="lo${i}" data-n="budget.${i}.lo" value="${esc(b.lo)}" aria-label="Mínimo de ${esc(b.i)}">–<input type="number" min="0" step="5" id="hi${i}" data-n="budget.${i}.hi" value="${esc(b.hi)}" aria-label="Máximo de ${esc(b.i)}"></span>${X('budget', i)}</div>`).join('');
+  sum();
 }
 function renderNY() {
   const N = S.ny;
@@ -479,39 +518,18 @@ function renderNY() {
   $('ny-days').innerHTML = N.days.map((d, i) => {
     const free = /^livre/i.test(d.day) && !d.night;
     return `<article class="day${d.big ? ' ny-big' : ''}${free ? ' free' : ''}">
-    <div class="d">${E(`ny.days.${i}.d`, d.d, 'strong')}${E(`ny.days.${i}.w`, d.w, 'em')}<span style="margin-left:auto">${X('ny.days', i)}</span></div>
+    <div class="d">${E(`ny.days.${i}.d`, d.d, 'strong')}${E(`ny.days.${i}.w`, d.w, 'em')}</div>
     <div><span class="lbl">De dia</span>${E(`ny.days.${i}.day`, d.day)}</div>
     <div><span class="lbl">À noite</span>${E(`ny.days.${i}.night`, d.night)}</div>
-    ${d.cost || editing ? `<div class="cost">${E(`ny.days.${i}.cost`, d.cost)}</div>` : ''}</article>`; }).join('');
-  $('ny-nye').innerHTML = cards('ny.nye', N.nye, 'place');
-  $('ny-ideas').innerHTML = cards('ny.ideas', N.ideas, 'idea');
-  $('ny-checks').innerHTML = N.checks.map((c, i) => `<label class="check${c.ok ? ' done' : ''}"><input type="checkbox" id="nyck${i}" data-ck="ny.checks.${i}"${c.ok ? ' checked' : ''}>${E(`ny.checks.${i}.t`, c.t)}${X('ny.checks', i)}</label>`).join('');
+    <div class="cost">${E(`ny.days.${i}.cost`, d.cost)}</div>${dayCtl('ny.days', i, d, N.days.length)}</article>`; }).join('');
+  $('ny-nye').innerHTML = placeCards('ny.nye', N.nye, 'place', 'ny.days');
+  $('ny-ideas').innerHTML = placeCards('ny.ideas', N.ideas, 'idea', 'ny.days');
+  $('ny-checks').innerHTML = checks('ny.checks', N.checks);
   const n = N.checks.filter(c => c.ok).length;
   $('ny-prog').style.width = (N.checks.length ? n / N.checks.length * 100 : 0) + '%';
   $('ny-chkTitle').textContent = `A decidir: ${n} de ${N.checks.length} feitos`;
   $('ny-sources').innerHTML = N.sources.map((x, i) => `<li>${E(`ny.sources.${i}`, x)}${X('ny.sources', i)}</li>`).join('');
 }
-const NAV = {
-  pr: [['dias', 'Dia a dia'], ['novos', 'Novos lugares'], ['transporte', 'Uber'], ['festas', 'Festas'], ['orcamento', 'Orçamento'], ['checklist', 'Antes de ir'], ['fontes', 'Fontes']],
-  ny: [['ny-dias', 'Dia a dia'], ['ny-reveillon', 'Réveillon'], ['ny-ideias', 'Ideias'], ['ny-decidir', 'A decidir'], ['ny-fontes', 'Fontes']],
-};
-let view = '';
-function route() {
-  const h = location.hash.slice(1);
-  let v = view || 'pr';
-  if (h === 'nova-york' || h.startsWith('ny-')) v = 'ny';
-  else if (h === 'porto-rico' || NAV.pr.some(n => n[0] === h)) v = 'pr';
-  if (v !== view) {
-    view = v;
-    $('v-pr').hidden = v !== 'pr'; $('v-ny').hidden = v !== 'ny';
-    $('tab-pr').toggleAttribute('aria-current', false); $('tab-ny').toggleAttribute('aria-current', false);
-    $('tab-' + v).setAttribute('aria-current', 'page');
-    $('nav').innerHTML = NAV[v].map(n => `<a href="#${n[0]}">${n[1]}</a>`).join('');
-    if (h === 'nova-york' || h === 'porto-rico') scrollTo(0, 0);
-  }
-  if (h && h !== 'nova-york' && h !== 'porto-rico') document.getElementById(h)?.scrollIntoView();
-}
-addEventListener('hashchange', route);
 function sum() {
   const lo = S.budget.reduce((a, b) => a + (+b.lo || 0), 0), hi = S.budget.reduce((a, b) => a + (+b.hi || 0), 0);
   $('sum').textContent = lo === hi ? `$${lo}` : `$${lo}–${hi}`;
@@ -521,64 +539,117 @@ function prog() {
   $('prog').style.width = (S.checks.length ? n / S.checks.length * 100 : 0) + '%';
   $('chkTitle').textContent = `Antes de ir: ${n} de ${S.checks.length} feitos`;
 }
-function setPath(p, v) { const ks = p.split('.'); let o = S; for (const k of ks.slice(0, -1)) o = o[k]; o[ks.at(-1)] = v; }
-function snap() { hist.push(JSON.stringify(S)); if (hist.length > 50) hist.shift(); $('undo').hidden = false; }
-function changed(msg) {
-  dirty = true;
-  try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {}
-  $('status').textContent = msg || 'Alterações não salvas';
+
+const NAV = {
+  pr: [['dias', 'Dia a dia'], ['novos', 'Novos lugares'], ['transporte', 'Uber'], ['festas', 'Festas'], ['orcamento', 'Orçamento'], ['checklist', 'Antes de ir'], ['fontes', 'Fontes']],
+  ny: [['ny-dias', 'Dia a dia'], ['ny-reveillon', 'Réveillon'], ['ny-ideias', 'Ideias'], ['ny-decidir', 'A decidir'], ['ny-fontes', 'Fontes']],
+};
+let view = '';
+try { view = ''; const last = sessionStorage.getItem('pr-view'); if (!location.hash && last) location.hash = last === 'ny' ? 'nova-york' : 'porto-rico'; } catch (e) {}
+function route() {
+  const h = location.hash.slice(1);
+  let v = view || 'pr';
+  if (h === 'nova-york' || h.startsWith('ny-')) v = 'ny';
+  else if (h === 'porto-rico' || NAV.pr.some(n => n[0] === h)) v = 'pr';
+  if (v !== view) {
+    view = v;
+    try { sessionStorage.setItem('pr-view', v); } catch (e) {}
+    $('v-pr').hidden = v !== 'pr'; $('v-ny').hidden = v !== 'ny';
+    $('tab-pr').removeAttribute('aria-current'); $('tab-ny').removeAttribute('aria-current');
+    $('tab-' + v).setAttribute('aria-current', 'page');
+    $('nav').innerHTML = NAV[v].map(n => `<a href="#${n[0]}">${n[1]}</a>`).join('');
+    if (h === 'nova-york' || h === 'porto-rico') scrollTo(0, 0);
+  }
+  if (h && h !== 'nova-york' && h !== 'porto-rico') document.getElementById(h)?.scrollIntoView();
 }
-let typing = null;
-document.addEventListener('focusin', e => { if (e.target.dataset?.k || e.target.dataset?.n) { snap(); typing = e.target; } });
+addEventListener('hashchange', route);
+
+function setPath(p, v) { const ks = p.split('.'); let o = S; for (const k of ks.slice(0, -1)) o = o[k]; o[ks.at(-1)] = v; }
+function snap() { hist.push(JSON.stringify(S)); if (hist.length > 80) hist.shift(); }
+function changed(msg) {
+  dirty = true; edits++;
+  try { localStorage.setItem(KEY, JSON.stringify({ base: BASE, s: S })); } catch (e) {}
+  $('savebar').hidden = false;
+  $('sbtext').textContent = msg || 'Alterações não salvas';
+  $('undo').disabled = !hist.length;
+}
+function act(fn, msg) { snap(); fn(); render(); changed(msg); }
+
+let snapped = null;
+document.addEventListener('focusin', e => { const t = e.target; if ((t.dataset?.k || t.dataset?.n) && snapped !== t) { snap(); snapped = t; } });
+document.addEventListener('focusout', e => { if (e.target === snapped) snapped = null; if (e.target.dataset?.n) budget(); });
 document.addEventListener('input', e => {
   const t = e.target;
-  if (t.dataset.k) { setPath(t.dataset.k, t.textContent); changed();}
-  if (t.dataset.n) { setPath(t.dataset.n, +t.value.replace(/\D/g, '') || 0); sum(); changed(); }
+  if (t.dataset.k) { setPath(t.dataset.k, t.textContent); changed(); }
+  if (t.dataset.n) { setPath(t.dataset.n, Math.max(0, +t.value || 0)); sum(); changed(); }
 });
-document.addEventListener('focusout', e => { if (e.target.dataset?.n) render(); });
 document.addEventListener('change', e => {
-  const i = e.target.dataset.ck;
-  if (i != null) { snap(); get(i).ok = e.target.checked; render(); changed(); if (!editing) save(); }
+  const t = e.target;
+  if (t.dataset.ck) act(() => { get(t.dataset.ck).ok = t.checked; });
+  if (t.dataset.fit && t.value !== '') {
+    const p = get(t.dataset.fit), d = get(t.dataset.days)[+t.value];
+    act(() => { d.day = /^livre/i.test(d.day) ? p.name : `${d.day} + ${p.name}`; }, `${p.name} encaixado em ${d.w} ${d.d}`);
+  }
 });
 const blank = {
-  days: () => ({ d: '', w: '', day: 'Novo dia', night: '', cost: '~$', big: false }),
-  nye: () => ({ name: 'Nova opção', when: 'Quando', what: 'O que é', tips: ['Dica'], warn: '' }),
-  ideas: () => ({ name: 'Nova ideia', when: 'Quando', what: 'O que é', tips: ['Dica'], warn: '' }),
-  places: () => ({ name: 'Novo lugar', when: 'Quando', what: 'O que é', tips: ['Dica'], warn: 'O que confirmar' }),
-  rides: () => ({ to: 'Destino', km: 10, t: '~min', full: '~$', pp: '~$' }),
-  parties: () => ({ n: 'Nova festa', w: 'Quando', e: 'Entrada' }),
+  days: () => ({ d: '', w: '', day: 'Livre', night: '', cost: '', big: false }),
+  nye: () => ({ name: 'Nova opção', when: '', what: '', tips: [], warn: '' }),
+  ideas: () => ({ name: 'Nova ideia', when: '', what: '', tips: [], warn: '' }),
+  places: () => ({ name: 'Novo lugar', when: '', what: '', tips: [], warn: '' }),
+  rides: () => ({ to: 'Destino', km: 10, t: '', full: '', pp: '' }),
+  parties: () => ({ n: 'Nova festa', w: '', e: '' }),
   budget: () => ({ i: 'Novo item', n: '', lo: 0, hi: 0 }),
-  checks: () => ({ t: 'Nova tarefa', ok: false }),
+  checks: () => ({ t: '', ok: false }),
 };
 document.addEventListener('click', e => {
   const t = e.target.closest('button'); if (!t) return;
-  if (t.dataset.add) { snap(); get(t.dataset.add).push(blank[t.dataset.add.split('.').pop()]()); render(); changed(); }
-  if (t.dataset.del) { e.preventDefault(); snap(); get(t.dataset.del).splice(+t.dataset.i, 1); render(); changed(); }
+  const d = t.dataset;
+  if (d.add) { act(() => get(d.add).push(blank[d.add.split('.').pop()]())); focusLast(d.add); }
+  if (d.del) { e.preventDefault(); act(() => get(d.del).splice(+d.i, 1), 'Removido. Desfazer traz de volta.'); }
+  if (d.star) act(() => { const o = get(d.star); o.big = !o.big; });
+  if (d.mv) act(() => { const a = get(d.mv), i = +d.i, j = i + +d.dir; [a[i], a[j]] = [a[j], a[i]]; });
+  if (d.vote) act(() => { const o = get(d.vote); o.votes ||= {}; o.votes[d.who] = !o.votes[d.who]; });
+  if (d.tip) { act(() => get(d.tip).tips.push('')); focusLast(d.tip + '.tips'); }
+  if (d.tipl) { act(() => get(d.tipl).push('')); focusLast(d.tipl); }
 });
+function focusLast(path) {
+  const n = get(path).length - 1;
+  const el = document.querySelector(`[data-k^="${path}.${n}"]`);
+  if (el) { el.focus(); el.scrollIntoView({ block: 'center' }); }
+}
 document.addEventListener('keydown', e => {
   if (e.key === 'Enter' && e.target.dataset?.k && !e.shiftKey) { e.preventDefault(); e.target.blur(); }
-  if ((e.metaKey || e.ctrlKey) && e.key === 'z' && editing && !e.target.isContentEditable && e.target.tagName !== 'INPUT') { e.preventDefault(); undo(); }
+  if ((e.metaKey || e.ctrlKey) && e.key === 's') { e.preventDefault(); if (dirty) save(); }
+  if ((e.metaKey || e.ctrlKey) && e.key === 'z' && !e.target.isContentEditable && e.target.tagName !== 'INPUT') { e.preventDefault(); undo(); }
 });
-function undo() { const h = hist.pop(); if (!h) return; S = JSON.parse(h); render(); changed('Desfeito'); $('undo').hidden = !hist.length; }
+function undo() { const h = hist.pop(); if (!h) return; S = JSON.parse(h); edits = Math.max(0, edits - 2); render(); changed('Desfeito'); }
 $('undo').onclick = undo;
-$('edit').onclick = async () => {
-  if (!editing) { editing = true; document.body.classList.add('editing'); $('edit').textContent = 'Salvar'; render(); $('status').textContent = 'Clique em qualquer texto para editar'; return; }
-  editing = false; document.body.classList.remove('editing'); $('edit').textContent = 'Editar'; render();
-  if (dirty) await save(); else $('status').textContent = '';
+$('discard').onclick = () => {
+  S = JSON.parse(RAW); if (!S.people) S.people = ['Luan', 'Breno'];
+  hist = []; dirty = false; edits = 0;
+  try { localStorage.removeItem(KEY); } catch (e) {}
+  render(); $('savebar').hidden = true;
 };
+$('edit').onclick = () => save();
 async function save() {
-  if (!art) { $('status').textContent = 'Salvo neste navegador'; return; }
+  document.activeElement?.blur?.();
+  if (!art) { $('sbtext').textContent = 'Guardado só neste navegador (a página não aceitou salvar aqui)'; return; }
   const json = JSON.stringify(S).replace(/</g, '\\u003c');
   const html = SRC.replace(/(<script type="application\/json" id="state">)[\s\S]*?(<\/script>)/, (m, a, b) => a + json + b);
-  $('status').textContent = 'Salvando…';
-  try { await art.publish(html); dirty = false; try { localStorage.removeItem(KEY); } catch (e) {} $('status').textContent = 'Salvo na página'; }
-  catch (err) {
+  $('sbtext').textContent = 'Salvando…'; $('edit').disabled = true;
+  try {
+    await art.publish(html);
+    dirty = false; try { localStorage.removeItem(KEY); } catch (e) {}
+    $('sbtext').textContent = 'Salvo para todo mundo que abre o link';
+  } catch (err) {
     const c = String(err?.code || err?.message || err);
-    $('status').textContent = /conflict/.test(c) ? 'Outra pessoa salvou antes; recarregando' : /not_granted|not_writer/.test(c) ? 'Só leitura: salvo neste navegador' : 'Não salvou; ficou neste navegador';
+    $('sbtext').textContent = /conflict/.test(c) ? 'Alguém salvou antes; a página vai recarregar' : /not_granted|not_writer/.test(c) ? 'Você só pode ver: mudanças ficam neste navegador' : 'Não salvou; suas mudanças ficaram neste navegador';
   }
+  $('edit').disabled = false;
 }
 render();
 route();
+try { if (localStorage.getItem(KEY)) { edits = 0; changed('Você tem alterações não salvas de antes'); } } catch (e) {}
 window.claude?.use?.('artifact').then(a => { art = a; }).catch(() => {});
 }
 </script>
