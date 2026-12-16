@@ -1,6 +1,6 @@
 # Job / internship search strategy
 
-Decided with Luan on 12/08/2026. Commands: **"find jobs"** (on demand), or the weekly digest (scheduled task).
+Decided with Luan on 12/08/2026. **Editable copy:** Luan can edit these criteria on his "Central de carreira" page (Currículo principal → "Como eu procuro vagas"), stored in the artifact db at `state/profile.search`. Where the page differs from this file, the page wins. Commands: **"find jobs"** (on demand), or the weekly digest (scheduled task).
 
 ## Scope
 | Term | Where | Hours |
