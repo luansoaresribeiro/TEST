@@ -33,7 +33,7 @@
 | Protective, 2027 Sales Summer Internship (Birmingham, AL) | Resume + CL built 12/11, awaiting approval | ✅ verified open 12/11; $21/hr; Lever form has hCaptcha → Luan submits with kit |
 | Mission Critical Group, 2027 Summer Internship (Finance & Accounting) | Resume + CL built 12/11, awaiting approval | ✅ verified open 12/11; SmartRecruiters form not reachable from here → Luan submits with kit |
 | Commonwealth Fusion Systems, Business Strategy Intern Summer 2027 (MA) | ❌ Not eligible (12/11) | Requires authorization "for any employer" (CPT is employer-specific) + export control |
-| Baptist Health, Undergraduate Intern Marketing PR (Coral Gables, per diem) | Resume + CL built 12/11, awaiting approval | ✅ verified open 12/11; $18/hr; Taleo account → Luan submits with kit |
+| Baptist Health, Undergraduate Intern Marketing PR (Coral Gables, per diem) | Needs Luan: Taleo account created 12/16; the Privacy Agreement includes a personal certification he must accept himself. Nothing submitted | ✅ verified open 12/11; $18/hr; Taleo account → Luan submits with kit |
 | Nucor, Operations & Sales Rotating Internship Summer 2027 (Opa-locka) | Closed (verified 12/11) | Position filled |
 | Southern Glazer's, Summer 2027 Corporate Communications (Miami) | Closed (verified 12/11) | Position filled |
 | FIFA27 (Rio), Social Partnerships Coordinator – 8 Host Cities | **Applied 12/11/2026** (confirmation email, submitted by Claude with Luan\'s approval) | ✅ verified open 12/11; Pinpoint form (simple) → Claude can submit once app.pinpointhq.com is allowed; jobs.fifa.com/en/postings/9ae2df35-1e87-45f8-9547-114c3bc1fd41 |
