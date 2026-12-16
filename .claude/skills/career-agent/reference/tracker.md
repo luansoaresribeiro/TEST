@@ -29,7 +29,7 @@
 | NFL, 2027 Undergraduate Summer Intern (NY) | ❌ Not eligible (12/11) | Form states no sponsorship of any kind, explicitly including CPT/OPT |
 | NFL, 2027 Undergraduate Summer Intern (CA) | ❌ Not eligible (12/11) | Same NFL form: no CPT/OPT support |
 | General Matter, Summer 2027 BD Internship (Los Angeles) | ❌ Not eligible (12/11) | Export-controlled: requires U.S. person status (citizen/green card/refugee/asylee) |
-| TikTok, LATAM Ad Product Strategy & Ops Intern 2027 Summer (São Paulo) | Resume + CL built; Luan submits from his device (TikTok mobile verification blocks remote submit) | ✅ verified open 12/11; 2nd/last TikTok app; kit: output/KIT_BATCH_2026-12-11.md |
+| TikTok, LATAM Ad Product Strategy & Ops Intern 2027 Summer (São Paulo) | Closed 12/16 (TikTok: "position no longer available or taken off"; nothing submitted; 1 TikTok application left until 12/31) | ✅ verified open 12/11; 2nd/last TikTok app; kit: output/KIT_BATCH_2026-12-11.md |
 | Protective, 2027 Sales Summer Internship (Birmingham, AL) | Resume + CL built 12/11, awaiting approval | ✅ verified open 12/11; $21/hr; Lever form has hCaptcha → Luan submits with kit |
 | Mission Critical Group, 2027 Summer Internship (Finance & Accounting) | Resume + CL built 12/11, awaiting approval | ✅ verified open 12/11; SmartRecruiters form not reachable from here → Luan submits with kit |
 | Commonwealth Fusion Systems, Business Strategy Intern Summer 2027 (MA) | ❌ Not eligible (12/11) | Requires authorization "for any employer" (CPT is employer-specific) + export control |
