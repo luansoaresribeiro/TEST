@@ -25,3 +25,9 @@ Discord · OpenAI · Claude · MCP servers · Supabase · Make · future dashboa
 
 > Note: "OpenClaw" in earlier notes = OpenAI. LLM vendor strategy (Claude-only
 > with model tiering vs. OpenAI + Claude) is being decided in discovery.
+
+## Personal Career Agent
+
+For anything about Luan's resume, cover letters, internships or job search, use the
+`career-agent` skill (`.claude/skills/career-agent/`). Its `reference/` files are the
+source of truth (master resume, profile, tracker) — update them when facts change.

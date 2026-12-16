@@ -1,0 +1,1 @@
+Put Luan's design .docx files here: master resume, tailored versions (Business/Commercial, Finance, marketing tech, sports business, LatAm influencer), and the Hard Rock / F1 cover letter. The agent bases new documents on these to keep his design.
