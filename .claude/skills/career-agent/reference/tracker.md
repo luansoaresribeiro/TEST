@@ -2,7 +2,7 @@
 
 | Company / Role | Status | Notes |
 |---|---|---|
-| Dolce & Gabbana Beauty, LatAm Influencer Marketing Intern | Resume built | Deadline was Nov 16, 2026; email HR.DGBeauty@dolcegabbana.it, subject "LATAM INFLUENCER MKT INTERN - LUAN RIBEIRO" |
+| Dolce & Gabbana Beauty, LatAm Influencer Marketing Intern | Closed (deadline Nov 16, 2026 passed) | Was email application; email HR.DGBeauty@dolcegabbana.it, subject "LATAM INFLUENCER MKT INTERN - LUAN RIBEIRO" |
 | Northwestern Mutual, College Financial Representative Intern | **Passed 1st interview (12/14/2026). 2nd (In-Depth) interview Tue 01/12/2027 2:30 PM EST, Zoom (confirmed by recruiter email 12/14); complete the Culture Index questionnaire first (job title: Intern)** | Luan: "foi boa, passei para a próxima fase". Interview feedback is recorded by Luan in the Central de carreira page |
 | Inter Miami, Partnership Development Intern (Spring 2027) | **Applied 11/04/2026** (confirmation email, sent by Luan) | **Top pick #1**; Paylocity 4592285 now JobNotFound (verified 12/11) |
 | Inter Miami, Partnership Activation Intern | **Applied 11/04/2026** (confirmation email, sent by Luan) | **Top pick #2** |
@@ -16,12 +16,12 @@
 | Inter Miami, Activations Ambassador | Skipped | Requires permanent work authorization |
 | Inter&Co (Banco Inter), Summer Experience Internship 2027, Miami | **Applied 11/04/2026** (confirmation email) | Posting has since closed (verified 12/08) |
 | Blue Water Shipping, Business Development Intern (Spring/Summer 2027) | Resume + CL built | Welcomes CPT/OPT; requires 20–25 hrs/week |
-| JPMorgan, CIB Risk Management Summer Analyst 2027 (NYC) | To build | Now eligible with Dec 2027 graduation; needs GPA ≥ 3.2 |
+| JPMorgan, CIB Risk Management Summer Analyst 2027 (NYC) | Not eligible (12/16) | 2027 posting: no sponsorship of any kind, including OPT/CPT; needs GPA ≥ 3.2 |
 | NBA, 2027 Summer Internship | Skipped | Applications closed |
 | Dietz Sports & Entertainment | Skipped | Michigan, likely unpaid/for credit |
 | Wärtsilä, Summer 2027 Corporate Internship | Skipped | Excludes F-1 |
 | Miami Open, operations role | Pending | Wanted light tailoring; posting not yet shared |
-| TikTok, Client Solutions Manager Intern GBS-LATAM, Summer 2027 (Miami) | Resume + CL built 12/08, awaiting Luan's submit (login portal) | ✅ verified open 12/08; rolling; max 2 TikTok apps; lifeattiktok.com/search/7684612598114240821 |
+| TikTok, Client Solutions Manager Intern GBS-LATAM, Summer 2027 (Miami) | Applied 12/16 (confirmed by TikTok email; Luan submitted from his device) | ✅ verified open 12/08; rolling; max 2 TikTok apps; lifeattiktok.com/search/7684612598114240821 |
 | Groot Hospitality, Marketing Intern, Spring 2027 (Miami Beach) | **Applied 12/09/2026** (confirmation email; submitted by Claude with Luan's approval) | ✅ verified open 12/08; $15/hr; 20–29 hrs/wk (clash) |
 | F1 Miami GP, 2027 MIA Academy Internship | Closed (verified 12/08) | TeamWork: closed to new applications |
 | Citi, Wealth – LATAM Summer Analyst 2027 | Closed (verified 12/08) | 404 |
@@ -29,7 +29,7 @@
 | NFL, 2027 Undergraduate Summer Intern (NY) | ❌ Not eligible (12/11) | Form states no sponsorship of any kind, explicitly including CPT/OPT |
 | NFL, 2027 Undergraduate Summer Intern (CA) | ❌ Not eligible (12/11) | Same NFL form: no CPT/OPT support |
 | General Matter, Summer 2027 BD Internship (Los Angeles) | ❌ Not eligible (12/11) | Export-controlled: requires U.S. person status (citizen/green card/refugee/asylee) |
-| TikTok, LATAM Ad Product Strategy & Ops Intern 2027 Summer (São Paulo) | Resume + CL built 12/11, awaiting Luan's approval + submit (login portal) | ✅ verified open 12/11; 2nd/last TikTok app; kit: output/KIT_BATCH_2026-12-11.md |
+| TikTok, LATAM Ad Product Strategy & Ops Intern 2027 Summer (São Paulo) | Resume + CL built; Luan submits from his device (TikTok mobile verification blocks remote submit) | ✅ verified open 12/11; 2nd/last TikTok app; kit: output/KIT_BATCH_2026-12-11.md |
 | Protective, 2027 Sales Summer Internship (Birmingham, AL) | Resume + CL built 12/11, awaiting approval | ✅ verified open 12/11; $21/hr; Lever form has hCaptcha → Luan submits with kit |
 | Mission Critical Group, 2027 Summer Internship (Finance & Accounting) | Resume + CL built 12/11, awaiting approval | ✅ verified open 12/11; SmartRecruiters form not reachable from here → Luan submits with kit |
 | Commonwealth Fusion Systems, Business Strategy Intern Summer 2027 (MA) | ❌ Not eligible (12/11) | Requires authorization "for any employer" (CPT is employer-specific) + export control |
