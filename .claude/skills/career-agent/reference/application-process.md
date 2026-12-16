@@ -10,7 +10,12 @@
 5. **Approval package** to Luan: verified link, files, full Q&A list, "check before you submit" items.
 6. **Submit** after "approve":
    - Public forms (Paylocity, Greenhouse, Lever, Workable without login): Claude fills and submits via headless browser, then saves a screenshot of the confirmation page in `output/confirmations/`.
-   - Login-required portals (TikTok, Workday, Oracle/JPM, Handshake, LinkedIn Easy Apply): Claude can't log in as Luan → hand him a submission kit (files + copy-paste answers + link). He submits.
+   - Login-required portals (Workday, SmartRecruiters, Taleo, TikTok, Oracle/JPM, etc.): since 12/16/2026 Luan wants **Claude to create the accounts and submit**.
+     - Use his Gmail address plus the standard password in the environment variable `JOB_SITES_PASSWORD`. Never print, log, echo, commit, store or screenshot the value; pass it to the browser script only through the environment.
+     - Never use "Sign in with Google".
+     - Email verification codes: read them from his Gmail. SMS codes and captchas: ask Luan (do not bypass captchas or anti-bot checks).
+     - If a site blocks remote submission (TikTok did, with mobile verification), hand him a submission kit (files + copy-paste answers + link) and he submits from his device.
+     - Submitting still needs his "aprovo" for that application.
 7. **Track**: after submitting, status = **"Submitted MM/DD – awaiting confirmation email"**. It becomes **"Applied MM/DD (confirmed by email)"** ONLY when the employer's confirmation email arrives in Gmail (Luan's rule 12/08/2026). No confirmation within 48h → tell Luan; the submission may have failed.
 8. Follow-up reminder ~10 business days after the confirmation.
 
