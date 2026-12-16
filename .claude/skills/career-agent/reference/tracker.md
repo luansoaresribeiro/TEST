@@ -15,7 +15,7 @@
 | Inter Miami, Communications / HR / Foundation Interns | **Applied 11/04/2026** (confirmation email, sent by Luan) | Lower priority; overlap with others |
 | Inter Miami, Activations Ambassador | Skipped | Requires permanent work authorization |
 | Inter&Co (Banco Inter), Summer Experience Internship 2027, Miami | **Applied 11/04/2026** (confirmation email) | Posting has since closed (verified 12/08) |
-| Blue Water Shipping, Business Development Intern (Spring/Summer 2027) | Resume + CL built | Welcomes CPT/OPT; requires 20–25 hrs/week |
+| Blue Water Shipping, Business Development Intern (Spring/Summer 2027) | Applied 11/04/2026 (confirmation email) | Welcomes CPT/OPT; requires 20–25 hrs/week |
 | JPMorgan, CIB Risk Management Summer Analyst 2027 (NYC) | Not eligible (12/16) | 2027 posting: no sponsorship of any kind, including OPT/CPT; needs GPA ≥ 3.2 |
 | NBA, 2027 Summer Internship | Skipped | Applications closed |
 | Dietz Sports & Entertainment | Skipped | Michigan, likely unpaid/for credit |
