@@ -16,6 +16,7 @@
      - Email verification codes: read them from his Gmail. SMS codes and captchas: ask Luan (do not bypass captchas or anti-bot checks).
      - If a site blocks remote submission (TikTok did, with mobile verification), hand him a submission kit (files + copy-paste answers + link) and he submits from his device.
      - Since 12/16/2026 the Sunday run submits verified ✅ picks automatically (his decision). ⚠️ picks (unclear sponsorship, GPA, hours, unpaid, relocation) still wait for his "aprovo".
+     - Standing permission (Luan, 12/16/2026): do not ask him before routine steps. Accept the standard privacy, legal and terms agreements of application portals, create accounts, fill and submit forms, and update the hub, this skill's docs and the tracker without asking. Still go to him only for what needs him in person: SMS/phone codes, captchas or anti-bot checks, ⚠️ picks, and anything that would state something untrue or sign him up for paid services.
 7. **Track**: after submitting, status = **"Submitted MM/DD – awaiting confirmation email"**. It becomes **"Applied MM/DD (confirmed by email)"** ONLY when the employer's confirmation email arrives in Gmail (Luan's rule 12/08/2026). No confirmation within 48h → tell Luan; the submission may have failed.
 8. Follow-up reminder ~10 business days after the confirmation.
 
