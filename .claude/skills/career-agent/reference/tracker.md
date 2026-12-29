@@ -1,4 +1,4 @@
-# Application tracker (last updated 12/21/2026)
+# Application tracker (last updated 12/29/2026)
 
 | Company / Role | Status | Notes |
 |---|---|---|
@@ -30,10 +30,10 @@
 | NFL, 2027 Undergraduate Summer Intern (CA) | ❌ Not eligible (12/11) | Same NFL form: no CPT/OPT support |
 | General Matter, Summer 2027 BD Internship (Los Angeles) | ❌ Not eligible (12/11) | Export-controlled: requires U.S. person status (citizen/green card/refugee/asylee) |
 | TikTok, LATAM Ad Product Strategy & Ops Intern 2027 Summer (São Paulo) | Closed 12/16 (TikTok: "position no longer available or taken off"; nothing submitted; 1 TikTok application left until 12/31) | ✅ verified open 12/11; 2nd/last TikTok app; kit: output/KIT_BATCH_2026-12-11.md |
-| Protective, 2027 Sales Summer Internship (Birmingham, AL) | Resume + CL built 12/11, awaiting approval | ✅ verified open 12/11; $21/hr; Lever form has hCaptcha → Luan submits with kit |
+| Protective, 2027 Sales Summer Internship (Birmingham, AL) | Needs Luan: kit ready; still open (rechecked 12/29); hCaptcha → Luan submits | ✅ verified open 12/11; $21/hr; Lever form has hCaptcha → Luan submits with kit |
 | Mission Critical Group, 2027 Summer Internship (Finance & Accounting) | Closed (verified 12/20: "Sorry, this job has expired") | Was blocked by DataDome anti-bot; never submitted |
 | Commonwealth Fusion Systems, Business Strategy Intern Summer 2027 (MA) | ❌ Not eligible (12/11) | Requires authorization "for any employer" (CPT is employer-specific) + export control |
-| Baptist Health, Undergraduate Intern Marketing PR (Coral Gables, per diem) | Needs Luan: Taleo account created 12/16; the Privacy Agreement includes a personal certification he must accept himself. Nothing submitted | ✅ verified open 12/11; $18/hr; Taleo account → Luan submits with kit |
+| Baptist Health, Undergraduate Intern Marketing PR (Coral Gables, per diem) | Needs Luan: privacy terms accepted with his OK (12/28); step 2 has 3 personal questions only he can answer. Nothing submitted | ✅ verified open 12/11; $18/hr; Taleo account → Luan submits with kit |
 | Nucor, Operations & Sales Rotating Internship Summer 2027 (Opa-locka) | Closed (verified 12/11) | Position filled |
 | Southern Glazer's, Summer 2027 Corporate Communications (Miami) | Closed (verified 12/11) | Position filled |
 | FIFA27 (Rio), Social Partnerships Coordinator – 8 Host Cities | **Applied 12/11/2026** (confirmation email, submitted by Claude with Luan\'s approval) | ✅ verified open 12/11; Pinpoint form (simple) → Claude can submit once app.pinpointhq.com is allowed; jobs.fifa.com/en/postings/9ae2df35-1e87-45f8-9547-114c3bc1fd41 |
@@ -44,13 +44,23 @@
 | FIFA27 (Rio), Recruitment Coordinator | **Applied 12/11/2026** (confirmation email, submitted by Claude with Luan\'s approval) | asks HR/ATS experience (he has none; CL says so); jobs.fifa.com/en/postings/49feb333-945f-4cf6-b0d9-d63da57a13b6 |
 | FIFA27 (Rio), Volunteer Platform / Technical Services Contract / Security Institutional Relations Coordinators + all Manager roles | Skipped (12/11) | Need specific professional experience he doesn't have (volunteer-system mgmt, procurement/contracts, security/public sector) or 3+ yrs |
 
-| Sotheby's, 2027 Summer Intern Program (NY) – Business Development | ⚠️ Kit ready 12/20, awaiting Luan's "aprovo" (relocation to NY + required 500-word essay). Deadline 12/31/2026 | Sunday search 12/20 |
-| Robinhood, FinOps Financial Analyst Intern Summer 2027 (NY) | ⚠️ Kit ready 12/20, awaiting "aprovo" (NY relocation; accounting-heavy; form asks about own businesses). Deadline 01/01/2027 | Sunday search 12/20 |
-| Planet, Intern FP&A (San Francisco) | ⚠️ Kit ready 12/20, awaiting "aprovo" (SF relocation). Deadline 02/01/2027 | Sunday search 12/20 |
-| GoFundMe, Finance Intern (FP&A) Summer 2027 | ⚠️ Kit ready 12/20, awaiting "aprovo" (near SF; personal question + signature only Luan can give) | Sunday search 12/20 |
-| Allegiant, Intern Financial Analyst Summer 2027 (Las Vegas) | ⚠️ Kit ready 12/20, awaiting "aprovo"; hCaptcha → Luan submits | Offers visa sponsorship; low pay, no relocation help |
-| OpenSesame, Partnerships Internship Summer 2027 (remote US) | Needs Luan: required creative project link (≤5-min video or slides on something built with AI). Deadline 02/14/2027 | Eligible; kit ready |
+| Sotheby's, 2027 Summer Intern Program (NY) – Business Development | Needs Luan: kit + 439-word essay ready (12/28); reCAPTCHA → Luan submits. Deadline 12/31/2026 11:59 PM EST | Sunday search 12/20 |
+| Robinhood, FinOps Financial Analyst Intern Summer 2027 (NY) | Needs Luan: kit ready (12/28); reCAPTCHA + public-office question → Luan submits. Deadline 01/01/2027 | Sunday search 12/20 |
+| Planet, Intern FP&A (San Francisco) | Needs Luan: kit ready (12/28); reCAPTCHA. Export-control access may bar him; do last. Deadline 02/01/2027 | Sunday search 12/20 |
+| GoFundMe, Finance Intern (FP&A) Summer 2027 | Needs Luan: kit ready (12/28); reCAPTCHA + review signature | Sunday search 12/20 |
+| Allegiant, Intern Financial Analyst Summer 2027 (Las Vegas) | ❌ Not eligible (12/28): form says no sponsorship now or future, including CPT/OPT | Posting had said sponsorship was offered |
+| OpenSesame, Partnerships Internship Summer 2027 (remote US) | Needs Luan: 6 slides on RA Assistant + resume ready (12/29); Luan reviews and submits. Deadline 02/14/2027 | Eligible; kit ready |
 | Inter Miami, Intern Marketing Operations (Sprint Season 2027) | ❌ Not eligible (12/20): knockout question on permanent work authorization | Sunday search 12/20 |
+| SRS Real Estate Partners, Intern (Brokerage, Fort Lauderdale) | **Applied 12/28/2026** (confirmation email 12/29, submitted by Claude) | Sunday search 12/27; Paylocity |
+| Florida Panthers, 2027 Summer Internship – Corporate Partnerships (Sunrise) | Needs Luan: kit ready; reCAPTCHA. Deadline 12/31/2026 5 PM | Sunday search 12/27 |
+| OpenFX, LATAM Market Intelligence Intern (Brickell) | Needs Luan: kit ready; reCAPTCHA | Sunday search 12/27 |
+| Schonfeld, 2027 Core Operations Intern (Miami) | Needs Luan: kit ready; reCAPTCHA | Sunday search 12/27 |
+| GA Telesis, Summer Intern 2027 – Sales (Fort Lauderdale) | Needs Luan: kit ready; captcha | Sunday search 12/27 |
+| Puig, Commercial Intern, Latam Distributors (Miami) | Needs Luan: kit ready; SuccessFactors login blocked for Claude | Sunday search 12/27 |
+| GoFundMe, College Athlete Engagement Intern Summer 2027 | Needs Luan: kit ready; reCAPTCHA + review signature | Sunday search 12/27 |
+| Fanatics Collectibles, User Acquisition Intern Summer 2027 (NY) | Needs Luan: resume ready; reCAPTCHA | Sunday search 12/27 |
+| Kaufman Rossin, Business Development Intern Spring 2027 (Miami) | Needs Luan: form filled; "Verify you are human" check | Sunday search 12/27 |
+| Enfinity Global, Corporate Finance Intern (Miami) | Needs Luan: kit ready; Workable human check | Sunday search 12/27 |
 
 **Note (12/08):** Gmail shows 11 Inter Miami Sprint Season applications sent 11/04/2026 (Communications, HR, Guest Services, BI, BI Software Dev, Operations, Community, Partnership Activation, Partnership Development, Foundation, IT). Plus Jr. Analyst BI and Director, Digital Marketing on 09/19/2026.
 
